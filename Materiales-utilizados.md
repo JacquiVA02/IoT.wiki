@@ -6,6 +6,8 @@
 * Resistencias
 * Display de 7 segmentos
 
+
+
 Los sensores implementados en dicho proyecto son opcionales y dependen de los requerimientos necesarios.
 Para la realización de dicha solución, implementamos los siguientes:
 * DHT11: Sensor de temperatura y humedad
