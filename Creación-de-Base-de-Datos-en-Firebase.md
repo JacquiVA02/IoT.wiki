@@ -10,3 +10,6 @@ Al entrar a la plataforma no olvides iniciar sesión, firebase te permite ingres
 Una vez que se ha accedido con un correo, podemos seleccionar _**“Comenzar”**_ para posteriormente dar clic en _**“Agregar proyecto”**_:
 ![f2](https://user-images.githubusercontent.com/118231871/204103870-0ae5a0d8-8bc3-4c4f-8a15-8fa1a392585d.png)
 ![f3](https://user-images.githubusercontent.com/118231871/204103932-86a23846-32b0-45a2-a166-58ae9def3135.png)
+
+Una vez estemos comenzando a crear nuestro proyecto, debemos colocarle un nombre, dependerá de para qué lo estemos utilizando:
+![f4](https://user-images.githubusercontent.com/118231871/204104075-e85f32b7-9c04-43d9-979b-9efdcea956fd.png)
