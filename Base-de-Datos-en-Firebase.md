@@ -37,10 +37,12 @@ Para las configuraciones dejaremos la ubicación tal cual cómo está, y para la
 ![f14](https://user-images.githubusercontent.com/118231871/204106140-9e2657bf-1c94-4e04-9213-ae70882d5423.PNG)
 ![f15](https://user-images.githubusercontent.com/118231871/204106141-3ea4f381-d1a0-48d8-acf6-7286b312e6a3.PNG)
 
+Listo, ya tenemos creada nuestra base de datos:
+![f16](https://user-images.githubusercontent.com/118231871/204106256-6c8b7bfc-aba3-4fa1-87c5-36f121826fda.PNG)
 
 
 
-# Dar Permisos Anónimos a Firebase para ingresar datos a través de la ESP32
+# Dar Permisos Anónimos a la Base de Datos
 
 Para lograr que nuestra placa ESP32 sea capaz de enviar libremente datos a nuestra base de datos, es necesario hacer algunas modificaciones, las cuales presentaremos paso a paso a continuación.
 
