@@ -19,6 +19,7 @@ A continuación aparecerá ésta pestaña, como en nuestro proyecto no necesitar
 
 
 Esperaremos un poco y en cuestión de segundos nuestro proyecto estará listo para usarse dándole al botón de _**"Continuar"**_:
+![f5 5](https://user-images.githubusercontent.com/118231871/204104709-ce952489-ddcf-482f-94cd-89200f4aae33.PNG)
 ![f6](https://user-images.githubusercontent.com/118231871/204104663-df4e72a0-a3bf-4f2b-b68e-a51658aa8052.png)
 
 
