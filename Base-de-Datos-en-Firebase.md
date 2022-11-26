@@ -27,7 +27,7 @@ Esperaremos un poco y en cuestión de segundos nuestro proyecto estará listo pa
 Una vez listo nuestro proyecto, tendremos acceso a la página de inicio de nuestra aplicación:
 ![f7](https://user-images.githubusercontent.com/118231871/204105211-da7dfca4-dcc0-4d75-879d-c3a96b774d64.png)
 
-Dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Realtime Database"_**:
+Dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Realtime Database"_**, la cual nos permitirá crear una base de datos en tiempo real:
 ![f12](https://user-images.githubusercontent.com/118231871/204105856-c5184990-3ec4-46d6-a62f-0c83eeb20b23.PNG)
 
 Una vez dentro del apartado crearemos una base de datos:
@@ -45,6 +45,13 @@ Listo, ya tenemos creada nuestra base de datos:
 # Dar Permisos Anónimos a la Base de Datos
 
 Para lograr que nuestra placa ESP32 sea capaz de enviar libremente datos a nuestra base de datos, es necesario hacer algunas modificaciones, las cuales presentaremos paso a paso a continuación.
+
+Una vez creada nuestra base de datos, vamos a ingresar al apartado de _**"Reglas"**_:
+![f17](https://user-images.githubusercontent.com/118231871/204106442-7cb0e33c-ee55-45a7-bd03-52414d535445.PNG)
+
+A continuación haremos los siguientes cambios y daremos en _**"Pubicar"**_:
+![f18](https://user-images.githubusercontent.com/118231871/204106503-fb0723ae-3a9c-4a64-90f3-fa2cf095d720.PNG)
+
 
 Dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Authentication"_**:
 ![f8](https://user-images.githubusercontent.com/118231871/204105439-7dcb1edb-44f0-4f8a-982e-1afc74197d39.PNG)
