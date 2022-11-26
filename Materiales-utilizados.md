@@ -10,7 +10,8 @@ La implementación de éste IDE dentro del proyecto reside en el uso del ESP32 y
 > Link de descarga de Arduino IDE -> https://www.arduino.cc/en/software/OldSoftwareReleases
 
 **NOTA:** Versiones recomendadas para el correcto funcionamiento: 1.8.16 y 1.8.13.
-No te recomendamos descargas las versiones más actuales debido a algunos problemas que presentamos durante el desarrollo del proyecto.
+
+No te recomendamos descargar las versiones más actuales debido a algunos problemas que presentamos durante el desarrollo del proyecto.
 
 
 * ## Uso del Lenguaje Python: Thonny 
