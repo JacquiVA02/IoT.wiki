@@ -8,6 +8,7 @@ El entorno de desarrollo integrado de Arduino es una aplicación multiplataforma
 La implementación de éste IDE dentro del proyecto reside en el uso del ESP32 y los demás componentes electrónicos que requieren de códigos en lenguaje C para conectarse unos con otros.
 
 > Link de descarga de Arduino IDE -> https://www.arduino.cc/en/software/OldSoftwareReleases
+
 **NOTA:** Versiones recomendadas para el correcto funcionamiento: 1.8.16 y 1.8.13.
 No te recomendamos descargas las versiones más actuales debido a algunos problemas que presentamos durante el desarrollo del proyecto.
 
