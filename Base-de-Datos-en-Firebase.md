@@ -63,3 +63,8 @@ Daremos clic en el apartado que dice _**"Anónimo"**_, cuando se nos abra la pes
 ![f10](https://user-images.githubusercontent.com/118231871/204105694-0b8a4702-6606-4095-9899-9854ee14a17b.PNG)
 ![f11](https://user-images.githubusercontent.com/118231871/204105695-c559e380-3913-4232-9f27-b1f432603a49.PNG)
 
+
+
+
+
+# Claves para el acceso a la App
