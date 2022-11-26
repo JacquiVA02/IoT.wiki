@@ -49,11 +49,11 @@ Para lograr que nuestra placa ESP32 sea capaz de enviar libremente datos a nuest
 Una vez creada nuestra base de datos, vamos a ingresar al apartado de _**"Reglas"**_:
 ![f17](https://user-images.githubusercontent.com/118231871/204106442-7cb0e33c-ee55-45a7-bd03-52414d535445.PNG)
 
-A continuación haremos los siguientes cambios y daremos en _**"Pubicar"**_:
+A continuación haremos los siguientes cambios y daremos en _**"Publicar"**_:
 ![f18](https://user-images.githubusercontent.com/118231871/204106503-fb0723ae-3a9c-4a64-90f3-fa2cf095d720.PNG)
 
 
-Dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Authentication"_**:
+Ahora, dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Authentication"_**:
 ![f8](https://user-images.githubusercontent.com/118231871/204105439-7dcb1edb-44f0-4f8a-982e-1afc74197d39.PNG)
 
 Una vez dentro, daremos clic en _**"Comenzar"**_:
