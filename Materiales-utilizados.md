@@ -4,6 +4,13 @@
 # Materiales: Software
 Los programas que utilizamos para el desarrollo de nuestro proyecto en el ámbito de Software fueron:
 * ## Arduino
+El entorno de desarrollo integrado de Arduino es una aplicación multiplataforma que está escrita en el lenguaje de programación Java. 
+La implementación de éste IDE dentro del proyecto reside en el uso del ESP32 y los demás componentes electrónicos que requieren de códigos en lenguaje C para conectarse unos con otros.
+
+> Link de descarga de Arduino IDE -> https://www.arduino.cc/en/software/OldSoftwareReleases
+**NOTA:** Versiones recomendadas para el correcto funcionamiento: 1.8.16 y 1.8.13.
+No te recomendamos descargas las versiones más actuales debido a algunos problemas que presentamos durante el desarrollo del proyecto.
+
 
 * ## Uso del Lenguaje Python: Thonny 
 El requisito de éste proyecto requería del uso del lenguaje de programación "Python", por lo que realmente el uso de un IDE queda libre y abierto a las preferencias personales, siempre y cuando se pueda hacer uso del lenguaje y las librerías necesarias para el funcionamiento del código.
