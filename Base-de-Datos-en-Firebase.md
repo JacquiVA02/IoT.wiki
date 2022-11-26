@@ -31,3 +31,6 @@ Para lograr que nuestra placa ESP32 sea capaz de enviar libremente datos a nuest
 
 Una vez listo nuestro proyecto, tendremos acceso a la página de inicio de nuestra aplicación:
 ![f7](https://user-images.githubusercontent.com/118231871/204105211-da7dfca4-dcc0-4d75-879d-c3a96b774d64.png)
+
+Dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Authentication"_**:
+![f8](https://user-images.githubusercontent.com/118231871/204105439-7dcb1edb-44f0-4f8a-982e-1afc74197d39.PNG)
