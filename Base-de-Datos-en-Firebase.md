@@ -24,15 +24,25 @@ Esperaremos un poco y en cuestión de segundos nuestro proyecto estará listo pa
 ![f5 5](https://user-images.githubusercontent.com/118231871/204104709-ce952489-ddcf-482f-94cd-89200f4aae33.PNG)
 ![f6](https://user-images.githubusercontent.com/118231871/204104663-df4e72a0-a3bf-4f2b-b68e-a51658aa8052.png)
 
+Una vez listo nuestro proyecto, tendremos acceso a la página de inicio de nuestra aplicación:
+![f7](https://user-images.githubusercontent.com/118231871/204105211-da7dfca4-dcc0-4d75-879d-c3a96b774d64.png)
+
+Dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Realtime Database"_**:
+![f12](https://user-images.githubusercontent.com/118231871/204105856-c5184990-3ec4-46d6-a62f-0c83eeb20b23.PNG)
+
+Una vez dentro del apartado crearemos una base de datos:
+![f13](https://user-images.githubusercontent.com/118231871/204106001-5bfd5272-f020-482b-aee4-3be8e70f3abc.PNG)
+
+Para las configuraciones dejaremos la ubicación tal cual cómo está, y para las reglas de seguridad seleccionaremos comenzar en **modo prueba**:
+![f14](https://user-images.githubusercontent.com/118231871/204106140-9e2657bf-1c94-4e04-9213-ae70882d5423.PNG)
+![f15](https://user-images.githubusercontent.com/118231871/204106141-3ea4f381-d1a0-48d8-acf6-7286b312e6a3.PNG)
+
 
 
 
 # Dar Permisos Anónimos a Firebase para ingresar datos a través de la ESP32
 
 Para lograr que nuestra placa ESP32 sea capaz de enviar libremente datos a nuestra base de datos, es necesario hacer algunas modificaciones, las cuales presentaremos paso a paso a continuación.
-
-Una vez listo nuestro proyecto, tendremos acceso a la página de inicio de nuestra aplicación:
-![f7](https://user-images.githubusercontent.com/118231871/204105211-da7dfca4-dcc0-4d75-879d-c3a96b774d64.png)
 
 Dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Authentication"_**:
 ![f8](https://user-images.githubusercontent.com/118231871/204105439-7dcb1edb-44f0-4f8a-982e-1afc74197d39.PNG)
