@@ -7,4 +7,6 @@ Al entrar a la plataforma no olvides iniciar sesión, firebase te permite ingres
 
 ![f1](https://user-images.githubusercontent.com/118231871/204103852-c8825efd-9f0b-400f-81ba-8b9d31a867ce.png)
 
-
+Una vez que se ha accedido con un correo, podemos seleccionar _**“Comenzar”**_ para posteriormente dar clic en _**“Agregar proyecto”**_:
+![f2](https://user-images.githubusercontent.com/118231871/204103870-0ae5a0d8-8bc3-4c4f-8a15-8fa1a392585d.png)
+![f3](https://user-images.githubusercontent.com/118231871/204103932-86a23846-32b0-45a2-a166-58ae9def3135.png)
