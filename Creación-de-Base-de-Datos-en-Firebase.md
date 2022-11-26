@@ -13,3 +13,8 @@ Una vez que se ha accedido con un correo, podemos seleccionar _**“Comenzar”*
 
 Una vez estemos comenzando a crear nuestro proyecto, debemos colocarle un nombre, dependerá de para qué lo estemos utilizando:
 ![f4](https://user-images.githubusercontent.com/118231871/204104075-e85f32b7-9c04-43d9-979b-9efdcea956fd.png)
+
+A continuación aparecerá ésta pestaña, como en nuestro proyecto no necesitaremos de Google Analytics, deshabilitaremos su uso, y una vez lo hayamos hecho, daremos clic en _**"Crear Proyecto"**_:
+![f55](https://user-images.githubusercontent.com/118231871/204104579-d7e766e0-0d1f-4b14-843d-ba4c98d32342.PNG)
+
+
