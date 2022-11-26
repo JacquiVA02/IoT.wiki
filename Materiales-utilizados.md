@@ -1,4 +1,14 @@
 # Materiales: Hardware
+* cable USB micro USB
+* Placa ESP32
+* Protoboard
+* Jumpers (macho-macho y macho-hembra)
+* Resistencias
+* Display de 7 segmentos
+* DHT11: Sensor de temperatura y humedad
+* Sensor de gas
+* Sensor de distancia
+* KY-038: Sensor de sonido
 
 
 # Materiales: Software
