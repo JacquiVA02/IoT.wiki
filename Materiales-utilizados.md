@@ -1,14 +1,17 @@
 # Materiales: Hardware
-* cable USB micro USB
+* Cable USB micro USB
 * Placa ESP32
 * Protoboard
 * Jumpers (macho-macho y macho-hembra)
 * Resistencias
 * Display de 7 segmentos
+
+Los sensores implementados en dicho proyecto son opcionales y dependen de los requerimientos necesarios.
+Para la realización de dicha solución, implementamos los siguientes:
 * DHT11: Sensor de temperatura y humedad
-* Sensor de gas
-* Sensor de distancia
-* KY-038: Sensor de sonido
+* MQ-135: Sensor de gas
+* HR-SR04: Sensor de distancia (ultrasónico)
+* MPU6050: Sensor de Aceleración y Rotación
 
 
 # Materiales: Software
