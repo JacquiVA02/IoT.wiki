@@ -26,3 +26,8 @@ Esperaremos un poco y en cuestión de segundos nuestro proyecto estará listo pa
 
 
 # Dar Permisos Anónimos a Firebase
+
+Para lograr que nuestra placa ESP32 sea capaz de enviar libremente datos a nuestra base de datos, es necesario hacer algunas modificaciones, las cuales presentaremos paso a paso a continuación.
+
+Una vez listo nuestro proyecto, tendremos acceso a la página de inicio de nuestra aplicación:
+![f7](https://user-images.githubusercontent.com/118231871/204105211-da7dfca4-dcc0-4d75-879d-c3a96b774d64.png)
