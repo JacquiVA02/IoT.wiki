@@ -4,7 +4,7 @@ El principal propósito de éste es leer tanto las 5 variables físicas que intr
 
 Además debe realizar una comparativa: 
 * Si el valor de **número** es mayor a 9, nuestro código en Python debe reemplazar lo que sea que se encuentra dentro de la variable **usuario** y escribir la frase: _El número es mayor a 9_.
-* Si el **número **es menor a 9, no se realiza ninguna modificación.
+* Si el **número ** es menor a 9, no se realiza ninguna modificación.
 
 
 ## Librerías
