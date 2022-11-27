@@ -7,7 +7,7 @@ Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 * Resistencias
 * Display de 7 segmentos
 
-El que utilizamos fue un display de 4 bits, sin embargo, también puede utilizarse el display de 1 bit el cual es más barato y mayormente implementado.
+      El que utilizamos fue un display de 4 bits, sin embargo, también puede utilizarse el display de 1 bit el cual es más barato y mayormente implementado.
 
 
 
