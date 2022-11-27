@@ -59,11 +59,16 @@ El siguiente conjunto de de bloques es el que nos permitirá obtener la informac
 Lo que realizan es básicamente una especie de _if_ que recorre las variables dentro del apartado de la base de datos correspondiente, y cuando una de las etiquetas de ésta coincide con el nombre que añadimos dentro de los bloques morados en AppInventor, tomará el valor directamente de la base y la mostrará en la etiqueta destinada en AppInventor.
 
 **Aspectos importantes:**
-* Las palabras dentro de los bloques morados deben estar igual escritas a cómo se encuentran las variables que se desean leer dentro de Firebasse.
+* Las palabras dentro de los bloques rosados deben estar igual escritas a cómo se encuentran las variables que se desean leer dentro de Firebasse.
 * Dentro de los bloques verde oscuro, se debe seleccionar la etiqueta destinada que fue colocada dentro de la Interfaz para mostrarse los datos de la base de datos correspondientes; es por ello que a las etiquetas que colocamos en la interfaz les cambiamos el nombre para poder distinguirlas (justo como en el tutorial); procura que tus etiquetas coincidan con la variables que tomas.
 
 ![ap5](https://user-images.githubusercontent.com/118231871/204122865-8768961c-043a-402b-9f81-c50c61a17742.PNG)
 
+El segundo conjunto de bloques se centra en enviar el "numero" y "usuario" que ingresará el cibernauta desde la aplicación que tendrá en su teléfono hacia la base de datos.
+
+**Aspectos importantes:**
+* En el bloque grande café, después de la palabra **cuando**, se debe colocar el nombre de la etiqueta que se le fue colocado al **Botón ** de _"Enviar"_ dentro de la interfaz.
+* Después de los bloques morados, dentro de los bloque rosados, se debe asegurar que el nombre de las variables colocado sea igual a cómo se encuentren dentro de la base de datos.
 ![ap6](https://user-images.githubusercontent.com/118231871/204122868-4073324d-40a0-46ae-9bac-d914622644f0.PNG)
 
 
