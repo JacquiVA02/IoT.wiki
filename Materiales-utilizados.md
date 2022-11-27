@@ -1,6 +1,7 @@
 # Materiales: Hardware
 * Cable USB micro USB
 * Placa ESP32
+
 Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 * Protoboard
 * Jumpers (macho-macho y macho-hembra)
