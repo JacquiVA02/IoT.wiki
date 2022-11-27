@@ -1,1 +1,1 @@
-Welcome to the IoT wiki!
+# Especificaciones para el entregable final del reto
