@@ -9,12 +9,22 @@ Para realizar cada una de las conexiones, fue necesario buscar cada una de las d
 
 
 # DHT11: Sensor de Humedad y Temperatura  
+## Datasheet: DHT11
+![ds2](https://user-images.githubusercontent.com/118231871/204113618-b87d62fd-bc66-4216-94cc-5676c84f716b.png)
 
 # MQ-135: Sensor de Gas
+## Datasheet: MQ-135
+![ds3](https://user-images.githubusercontent.com/118231871/204113647-ea190431-685f-4a3d-b32e-355333f9cf1a.png)
 
 # HR-SR04: Sensor de Distancia (ultrasónico)
+## Datasheet: HR-SR04
+![ds5](https://user-images.githubusercontent.com/118231871/204113702-f508fd3e-3161-4894-90d6-b9b771648f06.jpg)
 
 # MPU6050: Sensor de Aceleración y Rotación
+## Datasheet: MPU6050
+![ds6](https://user-images.githubusercontent.com/118231871/204113721-80285047-426d-446f-a6f9-32435096c608.png)
 
 # Display de 7 segmentos
+## Datasheet: Display
+![ds7](https://user-images.githubusercontent.com/118231871/204113731-651fdb54-1a4e-4dd5-b832-0e495b1f8826.png)
 
