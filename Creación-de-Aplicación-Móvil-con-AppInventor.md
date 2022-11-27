@@ -39,6 +39,10 @@ _**TUTORIAL PARA CREACIÓN DE INTERFAZ EN APPINVENTOR:**_
 Dentro del apartado de **"Experimental"**, arrastraremos hacia la pantalla de nuestra aplicación el único elemento que se encuentra, FirebaseDB:
 
 ![ap8](https://user-images.githubusercontent.com/118231871/204123060-57c0364e-d2e9-4592-86bf-3f42f16739ee.PNG)
+![ap9](https://user-images.githubusercontent.com/118231871/204123143-f6afc20f-a080-4bc2-bee9-51a133932f18.PNG)
+
+Una vez añadido, cambiaremos algunos datos dentro de la configuración, tal como se muestra en la imagen:
+![ap10](https://user-images.githubusercontent.com/118231871/204123353-1a8c1fc6-4c62-4419-8f00-40df1250e3dc.PNG)
 
 ![ap7](https://user-images.githubusercontent.com/118231871/204122938-46bb02b1-c755-4aea-ac87-5881af6d0893.PNG)
 
