@@ -46,7 +46,7 @@ Una vez añadido, cambiaremos algunos datos dentro de la configuración, tal com
 
 ![ap10](https://user-images.githubusercontent.com/118231871/204123353-1a8c1fc6-4c62-4419-8f00-40df1250e3dc.PNG)
 > ¿Cómo obtener la URL de mi base de datos en Firebase?
-Ingresa al siguiente link ->
+Ingresa al siguiente link -> https://github.com/JacquiVA02/IoT/wiki/Base-de-Datos-en-Firebase#url-de-mi-base-de-datos
 
 ![ap7](https://user-images.githubusercontent.com/118231871/204122938-46bb02b1-c755-4aea-ac87-5881af6d0893.PNG)
 
