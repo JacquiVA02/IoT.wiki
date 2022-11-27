@@ -98,5 +98,28 @@ La URL de la base de datos se encuentra dentro de Realtime Database:
 
 
 
+# Creación de App en Firebase
+
+Para la creación de nuestra aplicación, ingresaremos a **Configuración de proyecto**, donde bajaremos hasta llegar a la última opción.
+
+![p1](https://user-images.githubusercontent.com/118231871/204160323-bbc991c3-cb1b-45b6-8b73-80ef3c390d99.PNG)
+
+Al llegar al apartado de **"Tus apps"**, creamos una nueva al hacer clic en el botón azul con el símbolo **</>**:
+
+![p2](https://user-images.githubusercontent.com/118231871/204160376-f0b6e6d0-a21b-4468-80d0-50dcaf4d4848.PNG)
+
+Una vez dentro, agregaremos un nombre a nuestra nueva app y la registraremos.
+
+![p3](https://user-images.githubusercontent.com/118231871/204160454-983ac825-32a2-43e1-8f6a-31875b2c6bc5.PNG)
+
+Seleccionaremos la opción de **"Usar npm"** y posteriormente daremos clic en el botón **"Ir a consola"**:
+
+![p4](https://user-images.githubusercontent.com/118231871/204160475-8a025303-e47c-44b6-a3f4-701596d47123.PNG)
+
+![p5](https://user-images.githubusercontent.com/118231871/204160532-42ea9516-dd61-4b9d-b29f-fb94388f0612.PNG)
+
+¡Y listo!, ya tenemos nuestra aplicación.
+
+
 
 # Claves de acceso a la App
