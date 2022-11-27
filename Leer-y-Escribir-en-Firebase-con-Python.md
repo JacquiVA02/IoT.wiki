@@ -9,7 +9,7 @@ Además debe realizar una comparativa:
 
 ## Librerías
 
-La librería que se utilizará para ésta función es la siguiente:
+La librería que se utilizará para ésta función y para que el programa corra de manera correcta es la siguiente:
 
 
 ## Código
