@@ -80,6 +80,15 @@ Daremos clic en el apartado que dice _**"Anónimo"**_, cuando se nos abra la pes
 ![f11](https://user-images.githubusercontent.com/118231871/204105695-c559e380-3913-4232-9f27-b1f432603a49.PNG)
 
 
+# Dar Acceso con correo electrónico y contraseña a la Base de Datos
+
+Además del permiso anónimo para acceder a nuestra base de datos, también configuraremos los accesos para que los usuarios puedan registrarse por mediod e un correo electrónico y una contraseña siguiendo los pasos de las siguientes imágenes:
+
+![c1](https://user-images.githubusercontent.com/118231871/204146212-e94cb0cf-71fa-4c10-a464-18942882ef63.PNG)
+
+![c2](https://user-images.githubusercontent.com/118231871/204146217-15390fa5-b2cf-4cd1-ac83-a052ab40a0a3.PNG)
+
+
 
 # URL de mi Base de datos
 
