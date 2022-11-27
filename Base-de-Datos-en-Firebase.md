@@ -123,3 +123,13 @@ Seleccionaremos la opción de **"Usar npm"** y posteriormente daremos clic en el
 
 
 # Claves de acceso a la App
+
+Para poder tener acceso a nuestra aplicación y a la base de datos, debemos obtener las claves de acceso necesarias.
+
+Éstas las podemos encontrar en el apartado **"Tus apps"** dentro de la Configuración de proyecto.
+
+![p6](https://user-images.githubusercontent.com/118231871/204160654-5956c5e9-33b5-4e68-8b72-d9b787927b04.PNG)
+
+Bajamos un poco y encontraremos las claves dentro de la configuración del SDK, son las que se encuentran dentro del rectángulo rojo:
+
+![p7](https://user-images.githubusercontent.com/118231871/204160787-784aa266-d611-4295-8c38-64fb17af2f34.PNG)
