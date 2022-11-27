@@ -34,4 +34,5 @@ Accede a el código completo y comentado en la siguiente liga -> https://github.
 
 
 * Si el **número** en menor a 9:
+
 ![bd4](https://user-images.githubusercontent.com/118231871/204144969-5be91b83-2554-402b-a9d7-d697e6e6be06.PNG)
