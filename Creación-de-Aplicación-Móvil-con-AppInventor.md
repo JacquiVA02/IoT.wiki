@@ -56,6 +56,11 @@ Para realizar nuestra codificación, ingresaremos al apartado de **Bloques**, en
 
 
 El siguiente conjunto de de bloques es el que nos permitirá obtener la información desde la base de datos para mostrarla dentro de las etiquetas realizadas dentro de la interfaz de nuestra aplicación.
+Lo que realizan es básicamente una especie de _if_ que recorre las variables dentro del apartado de la base de datos correspondiente, y cuando una de las etiquetas de ésta coincide con el nombre que añadimos dentro de los bloques morados en AppInventor, tomará el valor directamente de la base y la mostrará en la etiqueta destinada en AppInventor.
+
+**Aspectos importantes:**
+* Las palabras dentro de los bloques morados deben estar igual escritas a cómo se encuentran las variables que se desean leer dentro de Firebasse.
+* Dentro de los bloques verde oscuro, se debe seleccionar la etiqueta destinada que fue colocada dentro de la Interfaz para mostrarse los datos de la base de datos correspondientes; es por ello que a las etiquetas que colocamos en la interfaz les cambiamos el nombre para poder distinguirlas (justo como en el tutorial); procura que tus etiquetas coincidan con la variables que tomas.
 
 ![ap5](https://user-images.githubusercontent.com/118231871/204122865-8768961c-043a-402b-9f81-c50c61a17742.PNG)
 
