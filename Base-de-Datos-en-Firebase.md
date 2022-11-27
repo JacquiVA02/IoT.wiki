@@ -10,35 +10,46 @@ Al entrar a la plataforma no olvides iniciar sesión, firebase te permite ingres
 ![f1](https://user-images.githubusercontent.com/118231871/204103852-c8825efd-9f0b-400f-81ba-8b9d31a867ce.png)
 
 Una vez que se ha accedido con un correo, podemos seleccionar _**“Comenzar”**_ para posteriormente dar clic en _**“Agregar proyecto”**_:
+
 ![f2](https://user-images.githubusercontent.com/118231871/204103870-0ae5a0d8-8bc3-4c4f-8a15-8fa1a392585d.png)
 ![f3](https://user-images.githubusercontent.com/118231871/204103932-86a23846-32b0-45a2-a166-58ae9def3135.png)
 
 Una vez estemos comenzando a crear nuestro proyecto, debemos colocarle un nombre, dependerá de para qué lo estemos utilizando y daremos en _**"Continuar"**_:
+
 ![f4](https://user-images.githubusercontent.com/118231871/204104075-e85f32b7-9c04-43d9-979b-9efdcea956fd.png)
 
 A continuación aparecerá ésta pestaña, como en nuestro proyecto no necesitaremos de Google Analytics, deshabilitaremos su uso, y una vez lo hayamos hecho, daremos clic en _**"Crear Proyecto"**_:
+
 ![f55](https://user-images.githubusercontent.com/118231871/204104579-d7e766e0-0d1f-4b14-843d-ba4c98d32342.PNG)
 
 
 Esperaremos un poco y en cuestión de segundos nuestro proyecto estará listo para usarse dándole al botón de _**"Continuar"**_:
+
 ![f5 5](https://user-images.githubusercontent.com/118231871/204104709-ce952489-ddcf-482f-94cd-89200f4aae33.PNG)
 ![f6](https://user-images.githubusercontent.com/118231871/204104663-df4e72a0-a3bf-4f2b-b68e-a51658aa8052.png)
 
 Una vez listo nuestro proyecto, tendremos acceso a la página de inicio de nuestra aplicación:
+
 ![f7](https://user-images.githubusercontent.com/118231871/204105211-da7dfca4-dcc0-4d75-879d-c3a96b774d64.png)
 
 Dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Realtime Database"_**, la cual nos permitirá crear una base de datos en tiempo real:
+
 ![f12](https://user-images.githubusercontent.com/118231871/204105856-c5184990-3ec4-46d6-a62f-0c83eeb20b23.PNG)
 
 Una vez dentro del apartado crearemos una base de datos:
+
 ![f13](https://user-images.githubusercontent.com/118231871/204106001-5bfd5272-f020-482b-aee4-3be8e70f3abc.PNG)
 
+
 Para las configuraciones dejaremos la ubicación tal cual cómo está, y para las reglas de seguridad seleccionaremos comenzar en **modo prueba**:
+
 ![f14](https://user-images.githubusercontent.com/118231871/204106140-9e2657bf-1c94-4e04-9213-ae70882d5423.PNG)
 ![f15](https://user-images.githubusercontent.com/118231871/204106141-3ea4f381-d1a0-48d8-acf6-7286b312e6a3.PNG)
 
 Listo, ya tenemos creada nuestra base de datos:
+
 ![f16](https://user-images.githubusercontent.com/118231871/204106256-6c8b7bfc-aba3-4fa1-87c5-36f121826fda.PNG)
+
 
 
 
@@ -47,22 +58,34 @@ Listo, ya tenemos creada nuestra base de datos:
 Para lograr que nuestra placa ESP32 sea capaz de enviar libremente datos a nuestra base de datos, es necesario hacer algunas modificaciones, las cuales presentaremos paso a paso a continuación.
 
 Una vez creada nuestra base de datos, vamos a ingresar al apartado de _**"Reglas"**_:
+
 ![f17](https://user-images.githubusercontent.com/118231871/204106442-7cb0e33c-ee55-45a7-bd03-52414d535445.PNG)
 
 A continuación haremos los siguientes cambios y daremos en _**"Publicar"**_:
+
 ![f18](https://user-images.githubusercontent.com/118231871/204106503-fb0723ae-3a9c-4a64-90f3-fa2cf095d720.PNG)
 
 
 Ahora, dentro del apartado de _**"Compilación"**_ daremos clic en la pestaña que dice **_"Authentication"_**:
+
 ![f8](https://user-images.githubusercontent.com/118231871/204105439-7dcb1edb-44f0-4f8a-982e-1afc74197d39.PNG)
 
 Una vez dentro, daremos clic en _**"Comenzar"**_:
+
 ![f9](https://user-images.githubusercontent.com/118231871/204105507-40ec3b63-bf1c-4519-9a09-69bb51bd1aee.PNG)
 
 Daremos clic en el apartado que dice _**"Anónimo"**_, cuando se nos abra la pestaña habilitaremos dicha opción y guardaremos:
+
 ![f10](https://user-images.githubusercontent.com/118231871/204105694-0b8a4702-6606-4095-9899-9854ee14a17b.PNG)
 ![f11](https://user-images.githubusercontent.com/118231871/204105695-c559e380-3913-4232-9f27-b1f432603a49.PNG)
 
+
+
+# URL de mi Base de datos
+
+La URL de la base de datos se encuentra dentro de Realtime Database:
+
+![f19](https://user-images.githubusercontent.com/118231871/204123552-9c156e30-c893-40ea-9d83-f22718c78e95.PNG)
 
 
 
