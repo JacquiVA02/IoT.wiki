@@ -9,6 +9,9 @@ Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 El que utilizamos fue un display de 4 bits, sin embargo, también puede utilizarse el display de 1 bit el cual es más barato y mayormente implementado.
 
 
+
+
+
 Los sensores implementados en dicho proyecto son opcionales y dependen de los requerimientos necesarios.
 Para la realización de dicha solución, implementamos los siguientes:
 * DHT11: Sensor de temperatura y humedad
