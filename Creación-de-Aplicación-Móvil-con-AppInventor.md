@@ -13,9 +13,10 @@ AppInventor permite iniciar sesión con Google, por lo que en primer lugar darem
 ![ap2](https://user-images.githubusercontent.com/118231871/204116358-e62f903e-a586-4d9d-a4f1-b6fab2430447.PNG)
 
 ## Diseño de Interfaz
-Lo primero que realizaremos en éste proceso es la creación de la interfaz que verá el usuario cuando tenga la aplicación en la pantalla de su celular; para ello, crearemos un nuevo proyecto dentro de AppInventor y le colocaremos un nombre.
-
+Lo primero que realizaremos en éste proceso es la creación de la interfaz que verá el usuario cuando tenga la aplicación en la pantalla de su celular; para ello, crearemos un nuevo proyecto dentro de AppInventor.
 ![ap3](https://user-images.githubusercontent.com/118231871/204118194-7dbd2b40-f589-4bcc-8ea8-4b09ddb0b69e.PNG)
+
+Le pondremos un nombre a nuestro proyecto y daremos clic en **Aceptar**.
 ![ap4](https://user-images.githubusercontent.com/118231871/204118272-015d7996-50aa-419b-a9b0-90bdaef8be7d.PNG)
 
 
