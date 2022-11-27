@@ -28,12 +28,15 @@ Ahora que ya contamos con nuestro proyecto, lo primero que realizaremos en éste
 
 Para ello, debemos agregar algunos elementos tal como se muestra en el siguiente video:
 
-_**TUTORIAL PARA CREACIÓN DE INTERFAZ EN APPINVENTOR**_
+_**TUTORIAL PARA CREACIÓN DE INTERFAZ EN APPINVENTOR:**_
 > https://youtu.be/Eal5ml8Tw4U
 
 
 ## "Código": Bloques de la aplicación
 
+![ap5](https://user-images.githubusercontent.com/118231871/204122865-8768961c-043a-402b-9f81-c50c61a17742.PNG)
+
+![ap6](https://user-images.githubusercontent.com/118231871/204122868-4073324d-40a0-46ae-9bac-d914622644f0.PNG)
 
 
 
