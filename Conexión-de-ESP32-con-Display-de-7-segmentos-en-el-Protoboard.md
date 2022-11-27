@@ -3,8 +3,8 @@ Tuvimos que acoplar las conexiones a nuestros recursos con apoyo del datasheet t
 
 
 ## Datasheet: Display 7 segmentos de 4 bits
-![dsDisplay](https://user-images.githubusercontent.com/118231871/204127528-c69ecb48-2d32-43d8-9c0e-2fbdf8f170a5.png)
-![dsdis](https://user-images.githubusercontent.com/118231871/204128304-3fa9354c-177b-4e9b-bff6-0fca1589d265.jpg)
+
+![buenoo](https://user-images.githubusercontent.com/118231871/204128382-02790e92-cf9d-472b-8841-5af1949d43b8.png)
 
 
 ## Conexiones implementadas
