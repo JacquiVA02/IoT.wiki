@@ -5,6 +5,15 @@ App inventor está diseñado para programar aplicaciones sencillas pero totalmen
 
 > Link a AppInventor -> https://appinventor.mit.edu
 
-Al ingresar al link de acceso, nos llevará a la página principal de ésta herramienta en línea que utilizaremos para lograr escribir y leer la información que se encuentra en la base de datos.
+Al ingresar al link de acceso, nos llevará a la página principal de ésta herramienta en línea que utilizaremos para lograr escribir y leer la información que se encuentra en la base de datos por medio de la aplicación que realizaremos.
+
+AppInventor permite iniciar sesión con Google, por lo que en primer lugar daremos clic en **Create Apps!** para que nos pida ingresar a nuestra cuenta y así comenzar con el desarrollo de nuestra nueva aplicación.
+
 ![ap1](https://user-images.githubusercontent.com/118231871/204115535-973f4e72-c88b-4709-bff3-be037c45e011.PNG)
+![ap2](https://user-images.githubusercontent.com/118231871/204116358-e62f903e-a586-4d9d-a4f1-b6fab2430447.PNG)
+
+
+
+
+
 
