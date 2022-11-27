@@ -3,8 +3,8 @@ Lo que nos permite realizar éste código es leer información desde la base de 
 El principal propósito de éste es leer tanto las 5 variables físicas que introducimos por medio de los sensores y Arduino, como los 2 valores que son ingresados por el usuario por medio de AppInventor.
 
 Además debe realizar una comparativa: 
-* Si el valor de **número** es mayor a 9, nuestro código en Python debe reemplazar lo que sea que se encuentra dentro de la variable **usuario** y escribir la frase: _El número es mayor a 9_.
-* Si el **número ** es menor a 9, no se realiza ninguna modificación.
+* Si el valor de **"número"** es mayor a 9, nuestro código en Python debe reemplazar lo que sea que se encuentra dentro de la variable **"usuario"** y escribir la frase: _El número es mayor a 9_.
+* Si el **"número"** es menor a 9, no se realiza ninguna modificación.
 
 
 ## Librerías
