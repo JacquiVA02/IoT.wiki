@@ -74,6 +74,12 @@ El segundo conjunto de bloques se centra en enviar el "numero" y "usuario" que i
 
 
 
+## Enlazar la aplicación con mi teléfono móvil
+
+**NOTA:** La aplicación funcionará si el teléfono posee Android. En caso de usar iOS, la conexión marcará error.
+
+
+
 
 
 
