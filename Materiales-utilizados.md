@@ -4,8 +4,6 @@
 
 Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 
-![ESP32](https://user-images.githubusercontent.com/118231871/204126536-0e447060-bafe-4c96-acbc-e723ce7eb2a8.jpg)
-
 * Protoboard
 * Jumpers (macho-macho y macho-hembra)
 * Resistencias
@@ -20,17 +18,8 @@ El que utilizamos fue un display de 4 bits, sin embargo, también puede utilizar
 Los sensores implementados en dicho proyecto son opcionales y dependen de los requerimientos necesarios.
 Para la realización de dicha solución, implementamos los siguientes:
 * DHT11: Sensor de temperatura y humedad
-
-![STemp](https://user-images.githubusercontent.com/118231871/204126559-011ab5d1-620e-41b4-b64f-51d680154ec6.jpg)
-
 * MQ-135: Sensor de gas
-
-![SGas](https://user-images.githubusercontent.com/118231871/204126562-f27553a0-7272-4d1b-836f-1c2812b50224.jpg)
-
 * HR-SR04: Sensor de distancia (ultrasónico)
-
-![SDistancia](https://user-images.githubusercontent.com/118231871/204126568-31e3e5ac-ea17-4d59-9e90-c259d9b23c54.jpg)
-
 * MPU6050: Sensor de Aceleración y Rotación
 
 
