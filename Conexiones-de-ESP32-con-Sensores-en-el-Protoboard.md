@@ -24,7 +24,5 @@ Para realizar cada una de las conexiones, fue necesario buscar cada una de las d
 ## Datasheet: MPU6050
 ![ds6](https://user-images.githubusercontent.com/118231871/204113721-80285047-426d-446f-a6f9-32435096c608.png)
 
-# Display de 7 segmentos
-## Datasheet: Display
-![ds7](https://user-images.githubusercontent.com/118231871/204113731-651fdb54-1a4e-4dd5-b832-0e495b1f8826.png)
+
 
