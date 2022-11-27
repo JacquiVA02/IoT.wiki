@@ -78,7 +78,18 @@ El segundo conjunto de bloques se centra en enviar el "numero" y "usuario" que i
 
 **NOTA:** La aplicación funcionará si el teléfono posee Android. En caso de usar iOS, la conexión marcará error.
 
+Para poder hacer uso de la app, es necesario descargar en tu teléfono móvil la aplicación **MIT App Inventor** que se encuentra en la Play Store:
 
+![appp](https://user-images.githubusercontent.com/118231871/204124470-8d34213b-5ea9-4046-8e62-43491a4dbb9a.jpg)
+
+
+El código QR del proyecto realizado en App Inventor se obtiene de la siguiente manera:
+
+![ap11](https://user-images.githubusercontent.com/118231871/204124644-19a23dad-8778-4c26-8750-ea68e24cb7d5.PNG)
+
+Una vez descargada la aplicación en el celular, podremos escanear el código QR de nuestra aplicación al seleccionar el botón azul:
+
+![appp2](https://user-images.githubusercontent.com/118231871/204124555-1110d442-4945-4284-877d-a25737824960.jpg)
 
 
 
