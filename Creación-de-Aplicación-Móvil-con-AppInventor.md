@@ -6,4 +6,5 @@ App inventor está diseñado para programar aplicaciones sencillas pero totalmen
 > Link a AppInventor -> https://appinventor.mit.edu
 
 Al ingresar al link de acceso, nos llevará a la página principal de ésta herramienta en línea que utilizaremos para lograr escribir y leer la información que se encuentra en la base de datos.
-![a1](https://user-images.githubusercontent.com/118231871/204110084-3a6175a2-d398-43e5-9567-4e2d258276d3.PNG)
+![ap1](https://user-images.githubusercontent.com/118231871/204115535-973f4e72-c88b-4709-bff3-be037c45e011.PNG)
+
