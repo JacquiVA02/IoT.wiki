@@ -48,7 +48,14 @@ Una vez añadido, cambiaremos algunos datos dentro de la configuración, tal com
 > ¿Cómo obtener la URL de mi base de datos en Firebase?
 Ingresa al siguiente link -> https://github.com/JacquiVA02/IoT/wiki/Base-de-Datos-en-Firebase#url-de-mi-base-de-datos
 
+
+
+Para realizar nuestra codificación, ingresaremos al apartado de **Bloques**, en donde encontraremos una pantalla en blanco y a la izquierda diferentes opciones de los tipos de bloques que podemos implementar.
+
 ![ap7](https://user-images.githubusercontent.com/118231871/204122938-46bb02b1-c755-4aea-ac87-5881af6d0893.PNG)
+
+
+El siguiente conjunto de de bloques es el que nos permitirá obtener la información desde la base de datos para mostrarla dentro de las etiquetas realizadas dentro de la interfaz de nuestra aplicación.
 
 ![ap5](https://user-images.githubusercontent.com/118231871/204122865-8768961c-043a-402b-9f81-c50c61a17742.PNG)
 
