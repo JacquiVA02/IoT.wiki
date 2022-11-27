@@ -34,6 +34,14 @@ _**TUTORIAL PARA CREACIÓN DE INTERFAZ EN APPINVENTOR:**_
 
 ## "Código": Bloques de la aplicación
 
+**IMPORTANTE:** Para editar los bloques de nuestra aplicación y que de ésta forma realice en enlace necesario para comunicarse con Firebase, debemos agregar un elemento más dentro de la Interfaz:
+
+Dentro del apartado de **"Experimental"**, arrastraremos hacia la pantalla de nuestra aplicación el único elemento que se encuentra, FirebaseDB:
+
+![ap8](https://user-images.githubusercontent.com/118231871/204123060-57c0364e-d2e9-4592-86bf-3f42f16739ee.PNG)
+
+![ap7](https://user-images.githubusercontent.com/118231871/204122938-46bb02b1-c755-4aea-ac87-5881af6d0893.PNG)
+
 ![ap5](https://user-images.githubusercontent.com/118231871/204122865-8768961c-043a-402b-9f81-c50c61a17742.PNG)
 
 ![ap6](https://user-images.githubusercontent.com/118231871/204122868-4073324d-40a0-46ae-9bac-d914622644f0.PNG)
