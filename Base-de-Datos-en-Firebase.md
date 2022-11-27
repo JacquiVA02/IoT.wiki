@@ -67,4 +67,4 @@ Daremos clic en el apartado que dice _**"Anónimo"**_, cuando se nos abra la pes
 
 
 
-# Claves para el acceso a la App
+# Claves de acceso a la App
