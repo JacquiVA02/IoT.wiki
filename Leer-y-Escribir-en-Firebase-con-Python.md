@@ -22,6 +22,6 @@ Ve al siguiente link -> https://github.com/JacquiVA02/IoT/wiki/Base-de-Datos-en-
 ![py1](https://user-images.githubusercontent.com/118231871/204143901-4d5d37f9-f3e8-4e79-a57b-353e47ca116b.PNG)
 
 
-Accede a el código completo en la siguiente liga -> https://github.com/JacquiVA02/IoT/blob/main/Leer_Escribir_BaseDeDatos.py
+Accede a el código completo y comentado en la siguiente liga -> https://github.com/JacquiVA02/IoT/blob/main/Leer_Escribir_BaseDeDatos.py
 
 
