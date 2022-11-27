@@ -15,5 +15,6 @@ Tuvimos que acoplar las conexiones a nuestros recursos con apoyo del datasheet t
 ## Código en Arduino
 
 El presente código lo que hace es imprimir dentro del display de 7 segmentos los números y letras del 0 a 15 consecutivamente en cierto periodo de tiempo. 
+
 https://github.com/JacquiVA02/IoT/blob/main/seven_segment_display.ino
 
