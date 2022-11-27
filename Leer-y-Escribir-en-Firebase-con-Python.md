@@ -25,3 +25,13 @@ Ve al siguiente link -> https://github.com/JacquiVA02/IoT/wiki/Base-de-Datos-en-
 Accede a el código completo y comentado en la siguiente liga -> https://github.com/JacquiVA02/IoT/blob/main/Leer_Escribir_BaseDeDatos.py
 
 
+### Ejemplo de Salida
+
+* Si el **número** en mayor a 9:
+
+![bd2](https://user-images.githubusercontent.com/118231871/204144928-347a6a82-0dc6-403b-916c-cda48747a19f.PNG)
+
+
+
+* Si el **número** en menor a 9:
+![bd4](https://user-images.githubusercontent.com/118231871/204144969-5be91b83-2554-402b-a9d7-d697e6e6be06.PNG)
