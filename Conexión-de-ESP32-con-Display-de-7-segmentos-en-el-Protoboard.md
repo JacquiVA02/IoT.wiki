@@ -4,7 +4,7 @@ Tuvimos que acoplar las conexiones a nuestros recursos con apoyo del datasheet t
 
 ## Datasheet: Display 7 segmentos de 4 bits
 
-![buenoo](https://user-images.githubusercontent.com/118231871/204128382-02790e92-cf9d-472b-8841-5af1949d43b8.png)
+![ds7](https://user-images.githubusercontent.com/118231871/204128423-d6631fb1-f9fd-4900-93cd-9572e4e2113a.png)
 
 
 ## Conexiones implementadas
