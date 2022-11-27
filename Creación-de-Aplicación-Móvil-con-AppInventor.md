@@ -24,7 +24,7 @@ Posteriormente colocaremos un nombre a nuestro proyecto y daremos clic en **Acep
 
 Ahora que ya contamos con nuestro proyecto, lo primero que realizaremos en éste proceso es la creación de la interfaz que verá el usuario cuando tenga la aplicación en la pantalla de su celular.
 
-Para ello, debemos agregar algunos elementos como se muestra en el siguiente video:
+Para ello, debemos agregar algunos elementos tal como se muestra en el siguiente video:
 
 
 
