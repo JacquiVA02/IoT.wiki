@@ -86,8 +86,10 @@ Para poder hacer uso de la app, es necesario descargar en tu teléfono móvil la
 El código QR del proyecto realizado en App Inventor se obtiene de la siguiente manera:
 
 ![ap11](https://user-images.githubusercontent.com/118231871/204124644-19a23dad-8778-4c26-8750-ea68e24cb7d5.PNG)
+![ap12](https://user-images.githubusercontent.com/118231871/204124804-543b0460-1f27-4f22-9467-bd0fed27bae4.PNG)
 
-Una vez descargada la aplicación en el celular, podremos escanear el código QR de nuestra aplicación al seleccionar el botón azul:
+
+Una vez descargada la aplicación en el celular y obtenido el código QR, podremos escanear el código QR de nuestra aplicación al seleccionar el botón azul o entrar por medio del código por medio del botón naranja:
 
 ![appp2](https://user-images.githubusercontent.com/118231871/204124555-1110d442-4945-4284-877d-a25737824960.jpg)
 
