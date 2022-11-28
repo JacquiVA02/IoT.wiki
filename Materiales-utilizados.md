@@ -17,7 +17,7 @@ Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 
 ![image](https://user-images.githubusercontent.com/114626853/204360667-c52adfac-2ccf-4cc3-8ba2-5e62e33abfea.png)
 
-* Resistencias de 110 OHM
+* Resistencias de 1.99 KOHM
 
 ![image](https://user-images.githubusercontent.com/114626853/204342582-e9d65f8b-eff4-420f-a547-b524706bf218.png)
 
