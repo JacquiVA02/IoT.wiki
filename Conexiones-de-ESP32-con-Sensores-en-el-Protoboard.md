@@ -34,6 +34,8 @@ El sensor ultrasónico utiliza un sonar para determinar la distancia a un objeto
 ## Conexiones entre ESP32 y Sensor de Distancia
 ![image](https://user-images.githubusercontent.com/114626853/204241337-02525c43-17a0-41d5-9359-4751ecf0e537.png)
 
+https://github.com/JacquiVA02/IoT/blob/main/Sdistancia.ino
+
 
 # MPU6050: Sensor de Aceleración y Rotación
 El MPU6050 incluye un giroscopio y un acelerómetro, lo que nos permite medir la rotación en los tres ejes, la aceleración estática debida a la gravedad y la aceleración dinámica debida al movimiento. Los acelerómetros internamente tienen un MEMS (MicroElectroMechanical Systems) que de forma similar a un sistema masa-resorte permite medir la aceleración. Los giroscopios utilizan un MEMS (MicroElectroMechanical Systems) para medir la velocidad angular usando el efecto Coriolis.
