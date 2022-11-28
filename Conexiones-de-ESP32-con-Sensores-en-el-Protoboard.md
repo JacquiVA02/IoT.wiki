@@ -11,6 +11,9 @@ Para realizar cada una de las conexiones, fue necesario buscar cada una de las d
 # DHT11: Sensor de Humedad y Temperatura  
 ## Datasheet: DHT11
 ![ds2](https://user-images.githubusercontent.com/118231871/204113618-b87d62fd-bc66-4216-94cc-5676c84f716b.png)
+## Conexión entre ESP32 y sensor de Humedad y Temperatura
+![image](https://user-images.githubusercontent.com/114626853/204214345-aeddad4e-c060-4adc-82a6-b0e48ac950a2.png)
+
 
 # MQ-135: Sensor de Gas
 ## Datasheet: MQ-135
