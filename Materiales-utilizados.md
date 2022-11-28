@@ -9,11 +9,13 @@ Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 * Protoboard
 * Jumpers (macho-macho y macho-hembra)
 * Resistencias de 110 OHM
+![image](https://user-images.githubusercontent.com/114626853/204342582-e9d65f8b-eff4-420f-a547-b524706bf218.png)
+
 * Display de 7 segmentos
 
 El que utilizamos fue un display de 4 bits, sin embargo, también puede utilizarse el display de 1 bit el cual es más barato y mayormente implementado.
 
-
+![image](https://user-images.githubusercontent.com/114626853/204342369-a5f6c304-86e4-49b5-8c9b-9ec672c8236c.png)
 
 
 ### Sensores
