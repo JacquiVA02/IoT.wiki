@@ -43,7 +43,7 @@ https://github.com/JacquiVA02/IoT/blob/main/SCalidadAire.ino
 ![image](https://user-images.githubusercontent.com/114626853/204241465-342bfaa7-5877-4311-bdc1-d1bb23faaf8e.png)
 
 
-##Links
+## Links
 
 https://www.todomicro.com.ar/insumos/224-sensor-de-temperatura-y-humedad-dht11-arduino.html
 https://www.juanjobeunza.com/esp32-dht11/
