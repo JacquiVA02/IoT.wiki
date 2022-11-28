@@ -9,6 +9,7 @@ Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 * Protoboard
 * Jumpers (macho-macho y macho-hembra)
 * Resistencias de 110 OHM
+
 ![image](https://user-images.githubusercontent.com/114626853/204342582-e9d65f8b-eff4-420f-a547-b524706bf218.png)
 
 * Display de 7 segmentos
