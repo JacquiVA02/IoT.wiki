@@ -82,7 +82,7 @@ Daremos clic en el apartado que dice _**"Anónimo"**_, cuando se nos abra la pes
 
 # Dar Acceso con correo electrónico y contraseña a la Base de Datos
 
-Además del permiso anónimo para acceder a nuestra base de datos, también configuraremos los accesos para que los usuarios puedan registrarse por mediod e un correo electrónico y una contraseña siguiendo los pasos de las siguientes imágenes:
+Además del permiso anónimo para acceder a nuestra base de datos, también configuraremos los accesos para que los usuarios puedan registrarse por medio de un correo electrónico y una contraseña siguiendo los pasos de las siguientes imágenes:
 
 ![c1](https://user-images.githubusercontent.com/118231871/204146212-e94cb0cf-71fa-4c10-a464-18942882ef63.PNG)
 
