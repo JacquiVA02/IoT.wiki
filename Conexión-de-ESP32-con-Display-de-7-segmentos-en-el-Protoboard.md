@@ -8,6 +8,8 @@ Tuvimos que acoplar las conexiones a nuestros recursos con apoyo del datasheet t
 
 
 ## Conexiones implementadas
+![image](https://user-images.githubusercontent.com/114626853/204245796-9ff3ffe5-c0ea-4dc0-ad7f-9ccf8440c62c.png)
+
 
 
 ## Implementación en Protoboard
