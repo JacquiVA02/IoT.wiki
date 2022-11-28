@@ -37,3 +37,7 @@ Al inicio del código se importan las librerías que son necesarias para la ejec
 
 
 **CÓDIGO FINAL DEL RETO ->** https://github.com/JacquiVA02/IoT/blob/main/esp32_firebase_reto.ino
+
+
+# Resultados/Salidas obtenidas
+
