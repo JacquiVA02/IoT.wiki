@@ -46,6 +46,8 @@ El MPU6050 incluye un giroscopio y un acelerómetro, lo que nos permite medir la
 ## Conexiones entre ESP32 y Sensor de Aceleración y Rotación
 ![image](https://user-images.githubusercontent.com/114626853/204241465-342bfaa7-5877-4311-bdc1-d1bb23faaf8e.png)
 
+https://github.com/JacquiVA02/IoT/blob/main/SaceleracionR.ino
+
 
 ##Links
 https://www.todomicro.com.ar/insumos/224-sensor-de-temperatura-y-humedad-dht11-arduino.html
