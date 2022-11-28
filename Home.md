@@ -20,3 +20,5 @@ campos permitir ́al usuario llenar esa información en la base de datos.
 3. Desarrollar un programa en Python para visualizar la información almacenada en la base de datos de
 Firebase. S ́ı el programa en Python detecta que el elemento numero es mayor a 9, entonces cambia
 el campo usuario por “elemento mayor a 9”
+
+[Desarrollo del proyecto](https://github.com/JacquiVA02/IoT/wiki/Materiales-utilizados)
