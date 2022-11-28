@@ -36,7 +36,14 @@ Al inicio del código se importan las librerías que son necesarias para la ejec
 
 Para poder conectar el proyecto al internet de la institución y al proyecto en firebase, debemos colocar tanto nuestro correo electrónico como la contraseña de éste en el apartado siguiente:
 
-![ar2](https://user-images.githubusercontent.com/118231871/204347091-9101b5ac-9e8e-496e-913d-719126030d61.PNG)
+![ar2 2](https://user-images.githubusercontent.com/118231871/204347308-565a849f-9d2d-4e86-a805-8bd4755e17d5.PNG)
+
+La última configuración que debe realizarse es en la siguiente sección de código.
+En el primer apartado se debe ingresar el APIKEY de la base de datos.
+En el segundo apartado se debe colocar la URL de dicha base.
+
+![ar3](https://user-images.githubusercontent.com/118231871/204347930-c63d2ba4-94cd-4b57-9ced-d591db3d3156.PNG)
+
 
 **CÓDIGO FINAL DEL RETO ->** https://github.com/JacquiVA02/IoT/blob/main/esp32_firebase_reto.ino
 
