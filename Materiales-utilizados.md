@@ -1,5 +1,8 @@
 # Materiales: Hardware
 * Cable USB micro USB
+
+![image](https://user-images.githubusercontent.com/114626853/204360556-01648d4a-76f4-481b-aa5a-19729cd334b8.png)
+
 * Placa ESP32
 
 Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
@@ -11,6 +14,9 @@ Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 ![image](https://user-images.githubusercontent.com/114626853/204342997-80c73c3f-ecd6-4ddf-9bce-22f7d8db5a63.png)
 
 * Jumpers (macho-macho y macho-hembra)
+
+![image](https://user-images.githubusercontent.com/114626853/204360667-c52adfac-2ccf-4cc3-8ba2-5e62e33abfea.png)
+
 * Resistencias de 110 OHM
 
 ![image](https://user-images.githubusercontent.com/114626853/204342582-e9d65f8b-eff4-420f-a547-b524706bf218.png)
