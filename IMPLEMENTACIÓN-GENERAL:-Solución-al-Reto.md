@@ -49,4 +49,10 @@ En el segundo apartado se debe colocar la URL de dicha base.
 
 
 # Resultados/Salidas obtenidas
+## Salida en Arduino
 
+## Variables en Firebase
+
+## Pantalla en AppInventor
+
+## Salida en Python
