@@ -34,6 +34,8 @@ El sensor ultrasónico utiliza un sonar para determinar la distancia a un objeto
 ## Conexiones entre ESP32 y Sensor de Distancia
 ![image](https://user-images.githubusercontent.com/114626853/204241337-02525c43-17a0-41d5-9359-4751ecf0e537.png)
 
+##Código: sensor ultrasónico HC-SR04 y ESP32
+El siguiente boceto es un ejemplo simple de cómo se puede obtener la distancia entre el sensor y un objeto utilizando la placa ESP32 con utilizando Arduino:
 https://github.com/JacquiVA02/IoT/blob/main/Sdistancia.ino
 
 
