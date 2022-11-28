@@ -51,7 +51,9 @@ Una vez descargado el software, para agregar el ESP32 debemos incluir alguna de 
 
 * https://dl.espressif.com/dl/package_esp32_index.json
 
+
 Para esto pulsaremos **Archivo** --> **Preferencias**
+
 ![image](https://user-images.githubusercontent.com/114626853/204336454-13dbf029-cd0a-42e7-ac91-4150d817de4c.png)
 
 ![image](https://user-images.githubusercontent.com/114626853/204337056-44189aea-1250-4a8f-8b52-acf1c5db6957.png)
