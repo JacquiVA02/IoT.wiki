@@ -11,6 +11,7 @@ Además debe realizar una comparativa:
 
 La librería que se utilizará para ésta función y para que el programa corra de manera correcta es la siguiente:
 
+![pyre1](https://user-images.githubusercontent.com/118231871/204175483-b1fe8f14-beb2-4015-af63-376a502a11f1.PNG)
 
 ## Código
 
