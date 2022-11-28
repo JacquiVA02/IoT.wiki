@@ -84,4 +84,6 @@ Sin embargo, si no conoces algún IDE que puedas utilizar, te recomendamos **Tho
 
 [Link de descarga de Thonny](https://thonny.org/)
 
+***
+
 [Creación de una base de datos en Firebase](https://github.com/JacquiVA02/IoT/wiki/Base-de-Datos-en-Firebase)
