@@ -15,6 +15,8 @@ Tuvimos que acoplar las conexiones a nuestros recursos con apoyo del datasheet t
 
 ## Implementación en Protoboard
 
+![qqq](https://user-images.githubusercontent.com/118231871/204363896-42ff9d62-e986-4cd5-bc7f-3a02278fea15.jpg)
+
 
 ## Código en Arduino
 
