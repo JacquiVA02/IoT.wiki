@@ -2,7 +2,7 @@ En nuestro caso, el display de 7 segmentos que conseguimos fue uno de 4 dígitos
 Tuvimos que acoplar las conexiones a nuestros recursos con apoyo del datasheet tanto del display como del ESP32 (https://github.com/JacquiVA02/IoT/wiki/Conexiones-de-ESP32-con-Sensores-en-el-Protoboard#datasheet-esp32-38-pines-esp-wroom-32).
 
 
-## Datasheet: Display 7 segmentos de 4 bits
+## Datasheet: Display 7 segmentos de 4 bits (cátodo común)
 
 ![ds7](https://user-images.githubusercontent.com/118231871/204128423-d6631fb1-f9fd-4900-93cd-9572e4e2113a.png)
 
