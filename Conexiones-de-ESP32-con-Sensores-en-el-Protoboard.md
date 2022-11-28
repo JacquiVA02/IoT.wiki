@@ -41,7 +41,7 @@ https://github.com/JacquiVA02/IoT/blob/main/SCalidadAire.ino
 
 
 # HR-SR04: Sensor de Distancia (ultrasónico)
-El sensor ultrasónico utiliza un sonar para determinar la distancia a un objeto, lee de 2 cm a 400 cm con una precisión de 0,3 cm. El transmisor de ultrasonido (clavija de activación) emite un sonido de alta frecuencia (40 kHz), el sonido viaja por el aire, entonces si encuentra un objeto, regresa al módulo y el receptor de ultrasonido (pin de eco) recibe el sonido reflejado (eco). Teniendo en cuenta la velocidad del sonido en el aire y el tiempo de viaje (tiempo transcurrido desde la transmisión y recepción de la señal) podemos calcular la distancia a un objeto.
+El sensor ultrasónico utiliza un sonar para determinar la distancia a un objeto, lee de 2 cm a 400 cm con una precisión de 0,3 cm. El transmisor de ultrasonido (clavija de activación) emite un sonido de alta frecuencia (40 kHz), el sonido viaja por el aire, entonces si encuentra un objeto regresa al módulo y el receptor de ultrasonido (pin de eco) recibe el sonido reflejado (eco). Teniendo en cuenta la velocidad del sonido en el aire y el tiempo de viaje (tiempo transcurrido desde la transmisión y recepción de la señal) podemos calcular la distancia a un objeto.
 ## Datasheet: HR-SR04
 ![ds5](https://user-images.githubusercontent.com/118231871/204113702-f508fd3e-3161-4894-90d6-b9b771648f06.jpg)
 ## Conexiones entre ESP32 y Sensor de Distancia
