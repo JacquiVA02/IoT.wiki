@@ -93,6 +93,7 @@ Una vez descargada la aplicación en el celular y obtenido el código QR, podrem
 
 ![appp2](https://user-images.githubusercontent.com/118231871/204124555-1110d442-4945-4284-877d-a25737824960.jpg)
 
+***
 
 [Conexiones de Sensores con ESP32](https://github.com/JacquiVA02/IoT/wiki/Conexiones-de-ESP32-con-Sensores-en-el-Protoboard)
 
