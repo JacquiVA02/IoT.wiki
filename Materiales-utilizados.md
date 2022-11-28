@@ -50,6 +50,7 @@ Una vez descargado el software, para agregar el ESP32 debemos incluir alguna de 
 * https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 
 * https://dl.espressif.com/dl/package_esp32_index.json
+
 Para esto pulsaremos **Archivo** --> **Preferencias**
 ![image](https://user-images.githubusercontent.com/114626853/204336454-13dbf029-cd0a-42e7-ac91-4150d817de4c.png)
 
