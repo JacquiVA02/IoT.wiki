@@ -7,7 +7,6 @@ Para realizar cada una de las conexiones, fue necesario buscar cada una de las d
 
 **NOTA:** La datasheet puede variar dependiendo del modelo de ESP32 que tengamos.
 
-
 # DHT11: Sensor de Humedad y Temperatura  
 Es un sensor digital de temperatura y humedad relativa de bajo costo y fácil uso. Utiliza un sensor capacitivo de humedad y un termistor para medir el aire circundante, y muestra los datos mediante una señal digital en el pin de datos, es posible tener nuevos datos cada 2 segundos. Puede medir la humedad en un rango desde 20% hasta 90% y temperatura en el rango de 0ºC a 50ºC.
 ## Datasheet: DHT11
@@ -29,6 +28,7 @@ https://github.com/JacquiVA02/IoT/blob/main/SCalidadAire.ino
 
 
 # HR-SR04: Sensor de Distancia (ultrasónico)
+El sensor ultrasónico utiliza un sonar para determinar la distancia a un objeto, lee de 2 cm a 400 cm con una precisión de 0,3 cm. El transmisor de ultrasonido (clavija de activación) emite un sonido de alta frecuencia (40 kHz), el sonido viaja por el aire, entonces si encuentra un objeto, regresa al módulo y el receptor de ultrasonido (pin de eco) recibe el sonido reflejado (eco). Teniendo en cuenta la velocidad del sonido en el aire y el tiempo de viaje (tiempo transcurrido desde la transmisión y recepción de la señal) podemos calcular la distancia a un objeto.
 ## Datasheet: HR-SR04
 ![ds5](https://user-images.githubusercontent.com/118231871/204113702-f508fd3e-3161-4894-90d6-b9b771648f06.jpg)
 ## Conexiones entre ESP32 y Sensor de Distancia
@@ -36,15 +36,17 @@ https://github.com/JacquiVA02/IoT/blob/main/SCalidadAire.ino
 
 
 # MPU6050: Sensor de Aceleración y Rotación
+El MPU6050 incluye un giroscopio y un acelerómetro, lo que nos permite medir la rotación en los tres ejes, la aceleración estática debida a la gravedad y la aceleración dinámica debida al movimiento. Los acelerómetros internamente tienen un MEMS (MicroElectroMechanical Systems) que de forma similar a un sistema masa-resorte permite medir la aceleración. Los giroscopios utilizan un MEMS (MicroElectroMechanical Systems) para medir la velocidad angular usando el efecto Coriolis.
 ## Datasheet: MPU6050
-![dsaceleracion](https://user-images.githubusercontent.com/118231871/204314670-2dd80633-8d87-4838-bdc4-0eb43d7d56bb.png)
+![Uploading dsaceleracion.png…]()
 
 ## Conexiones entre ESP32 y Sensor de Aceleración y Rotación
 ![image](https://user-images.githubusercontent.com/114626853/204241465-342bfaa7-5877-4311-bdc1-d1bb23faaf8e.png)
 
 
-## Links
-
+##Links
 https://www.todomicro.com.ar/insumos/224-sensor-de-temperatura-y-humedad-dht11-arduino.html
 https://www.juanjobeunza.com/esp32-dht11/
 https://www.didacticaselectronicas.com/index.php/sensores/gases/sensor-de-gas-mq135-2016-02-08-04-34-49-sensores-de-gas-gases-benzeno-nh3-co2-amoniaco-dioxiodo-de-carbono-mq135-mq-135-detail#:~:text=Descripci%C3%B3n%3A,%2C%20Benceno%2C%20Humo%20y%20CO2.
+https://lastminuteengineers.com/mpu6050-accel-gyro-arduino-tutorial/
+https://www.diarioelectronicohoy.com/blog/configurar-el-mpu6050#:~:text=El%20MPU6050%20es%20un%20sensor,un%20regulador%20de%20voltaje%20en
