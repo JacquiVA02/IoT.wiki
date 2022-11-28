@@ -55,12 +55,20 @@ https://github.com/JacquiVA02/IoT/blob/main/Sdistancia.ino
 # MPU6050: Sensor de Aceleración y Rotación
 El MPU6050 incluye un giroscopio y un acelerómetro, lo que nos permite medir la rotación en los tres ejes, la aceleración estática debida a la gravedad y la aceleración dinámica debida al movimiento. Los acelerómetros internamente tienen un MEMS (MicroElectroMechanical Systems) que de forma similar a un sistema masa-resorte permite medir la aceleración. Los giroscopios utilizan un MEMS (MicroElectroMechanical Systems) para medir la velocidad angular usando el efecto Coriolis.
 ## Datasheet: MPU6050
-
 ![dsaceleracion](https://user-images.githubusercontent.com/118231871/204318158-78c3848b-df84-43b1-8674-8a9fe69a1de8.png)
-
 ## Conexiones entre ESP32 y Sensor de Aceleración y Rotación
 ![image](https://user-images.githubusercontent.com/114626853/204241465-342bfaa7-5877-4311-bdc1-d1bb23faaf8e.png)
 
+## Código: sensor de Aceleración / Rotación y ESP32
+Para capturar la salida de datos del sensor es necesario contar con las siguientes librerías, así que realizamos los mismos pasos para encontrarlas, hacemos click en **Programa** --> **Incluir librería** --> **Administrar Bibliotecas**:
+Buscamos _mpu6050_:
+![image](https://user-images.githubusercontent.com/114626853/204328634-6ac9189a-bc93-44a1-931c-84a833b12ea2.png)
+_Adafruit Unified_:
+![image](https://user-images.githubusercontent.com/114626853/204330406-dc446ada-164e-46e1-ac10-b5222ecde629.png)
+_BusIO_:
+![image](https://user-images.githubusercontent.com/114626853/204331002-1f36736c-f13e-42b2-9128-fa7d69700360.png)
+
+El siguiente código nos sirve para leer la aceleración lineal y las imprime en el monitor serial:
 https://github.com/JacquiVA02/IoT/blob/main/SaceleracionR.ino
 
 
