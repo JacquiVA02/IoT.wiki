@@ -18,6 +18,9 @@ El que utilizamos fue un display de 4 bits, sin embargo, también puede utilizar
 Los sensores implementados en dicho proyecto son opcionales y dependen de los requerimientos necesarios.
 Para la realización de dicha solución, implementamos los siguientes:
 * DHT11: Sensor de temperatura y humedad
+
+![STemp](https://user-images.githubusercontent.com/118231871/204291189-7037ca2a-4945-48c9-ab02-a7bdd51f5a78.jpg)
+
 * MQ-135: Sensor de gas
 * HR-SR04: Sensor de distancia (ultrasónico)
 * MPU6050: Sensor de Aceleración y Rotación
