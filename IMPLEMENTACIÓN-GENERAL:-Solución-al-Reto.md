@@ -49,10 +49,38 @@ En el segundo apartado se debe colocar la URL de dicha base.
 
 
 # Resultados/Salidas obtenidas
-## Salida en Arduino
+## Cuando numero es menor a 9
 
-## Variables en Firebase
+Pantalla en AppInventor:
 
-## Pantalla en AppInventor
+![prue1](https://user-images.githubusercontent.com/118231871/204352322-e738a37b-7f8c-401e-ad49-f0467e6903be.jpg)
 
-## Salida en Python
+Salida de Python en Thonny:
+
+![prue1 1](https://user-images.githubusercontent.com/118231871/204353208-813f70c3-266d-4f38-9aad-6370e578f18a.jpg)
+
+Información en Base de Datos:
+
+
+Display de 7 segmentos:
+
+![prue111](https://user-images.githubusercontent.com/118231871/204354215-5cad46b7-5756-40b7-b418-a9e6d284ace2.jpg)
+
+
+
+
+## Cuando numero es mayor a 9
+
+Pantalla en AppInventor:
+
+![prue2](https://user-images.githubusercontent.com/118231871/204353463-f92448d8-c009-43ba-8dcb-7943db55aabc.jpg)
+
+Salida de Python en Thonny:
+
+![prue2 2](https://user-images.githubusercontent.com/118231871/204353758-428fcd2e-4477-4285-9b9c-be514d0a5527.jpg)
+
+Información en Base de Datos:
+
+Display de 7 segmentos:
+
+![prue222](https://user-images.githubusercontent.com/118231871/204354236-df657c39-c5e6-4ec7-9d10-cbb408d058a4.jpg)
