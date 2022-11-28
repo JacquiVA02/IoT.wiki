@@ -34,7 +34,9 @@ Al inicio del código se importan las librerías que son necesarias para la ejec
 
 ![arbueno](https://user-images.githubusercontent.com/118231871/204341214-e7ce0233-3a88-49ad-b99c-276d4c360ffa.PNG)
 
+Para poder conectar el proyecto al internet de la institución y al proyecto en firebase, debemos colocar tanto nuestro correo electrónico como la contraseña de éste en el apartado siguiente:
 
+![ar2](https://user-images.githubusercontent.com/118231871/204347091-9101b5ac-9e8e-496e-913d-719126030d61.PNG)
 
 **CÓDIGO FINAL DEL RETO ->** https://github.com/JacquiVA02/IoT/blob/main/esp32_firebase_reto.ino
 
