@@ -37,3 +37,7 @@ Accede a el código completo y comentado en la siguiente liga -> https://github.
 * Si el **número** en menor a 9:
 
 ![bd4](https://user-images.githubusercontent.com/118231871/204144969-5be91b83-2554-402b-a9d7-d697e6e6be06.PNG)
+
+***
+
+[Implementación general](https://github.com/JacquiVA02/IoT/wiki/IMPLEMENTACI%C3%93N-GENERAL:-Soluci%C3%B3n-al-Reto)
