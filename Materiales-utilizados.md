@@ -58,6 +58,11 @@ Para esto pulsaremos **Archivo** --> **Preferencias**
 
 ![image](https://user-images.githubusercontent.com/114626853/204337056-44189aea-1250-4a8f-8b52-acf1c5db6957.png)
 
+Además se requiere instalar la paquetería de la _Placa ESP32_, siguiendo estos pasos:
+**Herramientas** --> **Placa...** --> **Gestor de tarjetas**
+![image](https://user-images.githubusercontent.com/114626853/204341601-bcdea097-f74b-4963-9859-3e0157dee5ad.png)
+![image](https://user-images.githubusercontent.com/114626853/204341956-c4012943-4cf7-4789-9bea-0b489bab6245.png)
+
 
 * ## Uso del Lenguaje Python: Thonny 
 El requisito de éste proyecto requería del uso del lenguaje de programación "Python", por lo que realmente el uso de un IDE queda libre y abierto a las preferencias personales, siempre y cuando se pueda hacer uso del lenguaje y las librerías necesarias para el funcionamiento del código.
