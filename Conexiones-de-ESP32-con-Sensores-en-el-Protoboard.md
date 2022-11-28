@@ -11,21 +11,23 @@ Para realizar cada una de las conexiones, fue necesario buscar cada una de las d
 # DHT11: Sensor de Humedad y Temperatura  
 ## Datasheet: DHT11
 ![ds2](https://user-images.githubusercontent.com/118231871/204113618-b87d62fd-bc66-4216-94cc-5676c84f716b.png)
-## Conexión entre ESP32 y sensor de Humedad y Temperatura
+## Conexión entre ESP32 y Sensor de Humedad y Temperatura
 ![image](https://user-images.githubusercontent.com/114626853/204214345-aeddad4e-c060-4adc-82a6-b0e48ac950a2.png)
 
 
 # MQ-135: Sensor de Gas
 ## Datasheet: MQ-135
 ![ds3](https://user-images.githubusercontent.com/118231871/204113647-ea190431-685f-4a3d-b32e-355333f9cf1a.png)
+## Conexión entre ESP32 Y Sensor de Gas
 
 # HR-SR04: Sensor de Distancia (ultrasónico)
 ## Datasheet: HR-SR04
 ![ds5](https://user-images.githubusercontent.com/118231871/204113702-f508fd3e-3161-4894-90d6-b9b771648f06.jpg)
+## Conexión entre ESP32 y Sensor de Distancia
 
 # MPU6050: Sensor de Aceleración y Rotación
 ## Datasheet: MPU6050
 ![ds6](https://user-images.githubusercontent.com/118231871/204113721-80285047-426d-446f-a6f9-32435096c608.png)
-
+## Conexión entre ESP32 y Sensor de Aceleración y Rotación
 
 
