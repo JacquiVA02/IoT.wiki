@@ -87,3 +87,7 @@ Información en Base de Datos:
 Display de 7 segmentos:
 
 ![prue222](https://user-images.githubusercontent.com/118231871/204354236-df657c39-c5e6-4ec7-9d10-cbb408d058a4.jpg)
+
+***
+
+[Conclusiones](https://github.com/JacquiVA02/IoT/wiki/Conclusi%C3%B3n)
