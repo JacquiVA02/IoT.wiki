@@ -46,18 +46,14 @@ La implementación de éste IDE dentro del proyecto reside en el uso del ESP32 y
 
 No te recomendamos descargar las versiones más actuales debido a algunos problemas que presentamos durante el desarrollo del proyecto.
 
-Una vez descargado el software, para agregar el ESP32 debemos incluir alguna de las siguientes URL:
+Una vez descargado el software, para agregar el ESP32 debemos incluir alguna de las siguientes URL en el apartado **Gestor de URLs Adicionales de Tarjetas**:
 * https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 
 * https://dl.espressif.com/dl/package_esp32_index.json
 Para esto pulsaremos **Archivo** --> **Preferencias**
 ![image](https://user-images.githubusercontent.com/114626853/204336454-13dbf029-cd0a-42e7-ac91-4150d817de4c.png)
-![image](https://user-images.githubusercontent.com/114626853/204337313-a6872d41-6d85-4e0b-95ea-e83b5f73bb85.png)
-
 
 ![image](https://user-images.githubusercontent.com/114626853/204337056-44189aea-1250-4a8f-8b52-acf1c5db6957.png)
-
-
 
 
 * ## Uso del Lenguaje Python: Thonny 
