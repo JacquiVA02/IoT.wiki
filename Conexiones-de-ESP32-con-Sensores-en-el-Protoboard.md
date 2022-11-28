@@ -72,7 +72,7 @@ _BusIO_:
 El siguiente código nos sirve para leer la aceleración lineal y las imprime en el monitor serial:
 https://github.com/JacquiVA02/IoT/blob/main/SaceleracionR.ino
 
-##Referencias
+## Referencias
 Para obtener más información sobre los sensores recomendamos los siguientes links
 * https://www.todomicro.com.ar/insumos/224-sensor-de-temperatura-y-humedad-dht11-arduino.html
 * https://www.juanjobeunza.com/esp32-dht11/
