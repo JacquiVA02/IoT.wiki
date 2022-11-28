@@ -24,6 +24,7 @@ Es un sensor utilizado para controlar la calidad de aire, se encarga de la detec
 ![ds3](https://user-images.githubusercontent.com/118231871/204113647-ea190431-685f-4a3d-b32e-355333f9cf1a.png)
 ## Conexiones entre ESP32 y Sensor de Gas
 ![image](https://user-images.githubusercontent.com/114626853/204300258-5e217c5a-2a85-45f2-8c09-3bb3aba6a737.png)
+https://github.com/JacquiVA02/IoT/blob/main/SCalidadAire.ino
 
 
 
