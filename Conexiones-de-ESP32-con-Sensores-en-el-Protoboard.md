@@ -15,6 +15,8 @@ Es un sensor digital de temperatura y humedad relativa de bajo costo y fácil us
 ## Conexiones entre ESP32 y Sensor de Humedad y Temperatura
 ![image](https://user-images.githubusercontent.com/114626853/204241135-d84685de-88d2-4499-975f-a1df299c315c.png)
 
+https://github.com/JacquiVA02/IoT/blob/main/dht11_gpio_4.ino
+
 
 # MQ-135: Sensor de Gas
 ## Datasheet: MQ-135
