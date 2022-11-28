@@ -1,5 +1,6 @@
 # Conexiones Finales
 
-# Interfaz final en App Inventor
+# Interfaz y Bloques finales en App Inventor
+
 
 # Código Final en Arduino
