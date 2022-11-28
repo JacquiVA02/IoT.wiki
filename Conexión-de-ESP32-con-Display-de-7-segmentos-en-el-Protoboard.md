@@ -22,3 +22,6 @@ El presente código lo que hace es imprimir dentro del display de 7 segmentos lo
 
 https://github.com/JacquiVA02/IoT/blob/main/seven_segment_display.ino
 
+***
+
+[Lectura y escritura en Firebase con Python](https://github.com/JacquiVA02/IoT/wiki/Leer-y-Escribir-en-Firebase-con-Python)
