@@ -81,3 +81,4 @@ Para obtener más información sobre los sensores recomendamos los siguientes li
 * https://www.diarioelectronicohoy.com/blog/configurar-el-mpu6050#:~:text=El%20MPU6050%20es%20un%20sensor,un%20regulador%20de%20voltaje%20en
 
 ***
+[Conexión](https://github.com/JacquiVA02/IoT/wiki/Conexi%C3%B3n-de-ESP32-con-Display-de-7-segmentos-en-el-Protoboard)
