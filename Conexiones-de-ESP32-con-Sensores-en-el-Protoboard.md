@@ -19,6 +19,7 @@ https://github.com/JacquiVA02/IoT/blob/main/dht11_gpio_4.ino
 
 
 # MQ-135: Sensor de Gas
+Es un sensor utilizado para controlar la calidad de aire, este sensor es capaz de detectar un amplio rango de gases que incluye: NH3 (Amoníaco), NOx (Óxidos de nitrógeno), alcohol, Benceno, Humo y CO2 (Dióxido de carbono)
 ## Datasheet: MQ-135
 ![ds3](https://user-images.githubusercontent.com/118231871/204113647-ea190431-685f-4a3d-b32e-355333f9cf1a.png)
 ## Conexiones entre ESP32 y Sensor de Gas
