@@ -45,12 +45,12 @@ Dentro del apartado de **"Experimental"**, arrastraremos hacia la pantalla de nu
 Una vez añadido, cambiaremos algunos datos dentro de la configuración, tal como se muestra en la imagen:
 
 ![ap10](https://user-images.githubusercontent.com/118231871/204123353-1a8c1fc6-4c62-4419-8f00-40df1250e3dc.PNG)
-> ¿Cómo obtener la URL de mi base de datos en Firebase?
-Ingresa al siguiente link -> https://github.com/JacquiVA02/IoT/wiki/Base-de-Datos-en-Firebase#url-de-mi-base-de-datos
+
+[¿Cómo obtener la URL de mi base de datos en Firebase?](https://github.com/JacquiVA02/IoT/wiki/Base-de-Datos-en-Firebase#url-de-mi-base-de-datos)
 
 
 
-Para realizar nuestra codificación, ingresaremos al apartado de **Bloques**, en donde encontraremos una pantalla en blanco y a la izquierda diferentes opciones de los tipos de bloques que podemos implementar.
+Para realizar nuestra codificación, ingresaremos al apartado de **Bloques** , en donde encontraremos una pantalla en blanco y a la izquierda diferentes opciones de los tipos de bloques que podemos implementar.
 
 ![ap7](https://user-images.githubusercontent.com/118231871/204122938-46bb02b1-c755-4aea-ac87-5881af6d0893.PNG)
 
