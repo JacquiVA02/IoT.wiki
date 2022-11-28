@@ -133,3 +133,5 @@ Para poder tener acceso a nuestra aplicación y a la base de datos, debemos obte
 Bajamos un poco y encontraremos las claves dentro de la configuración del SDK, son las que se encuentran dentro del rectángulo rojo:
 
 ![p7](https://user-images.githubusercontent.com/118231871/204160787-784aa266-d611-4295-8c38-64fb17af2f34.PNG)
+
+[Creación de Aplicación móvil en AppInventor](https://github.com/JacquiVA02/IoT/wiki/Creaci%C3%B3n-de-Aplicaci%C3%B3n-M%C3%B3vil-con-AppInventor)
