@@ -61,6 +61,7 @@ Salida de Python en Thonny:
 
 Información en Base de Datos:
 
+![prueU](https://user-images.githubusercontent.com/118231871/204354623-b7649235-f9c9-4238-83f9-4c90113d4ca6.PNG)
 
 Display de 7 segmentos:
 
@@ -80,6 +81,8 @@ Salida de Python en Thonny:
 ![prue2 2](https://user-images.githubusercontent.com/118231871/204353758-428fcd2e-4477-4285-9b9c-be514d0a5527.jpg)
 
 Información en Base de Datos:
+
+![prueD](https://user-images.githubusercontent.com/118231871/204354729-afa1c6d8-5c73-4f1e-9c3d-a321dbb971c7.PNG)
 
 Display de 7 segmentos:
 
