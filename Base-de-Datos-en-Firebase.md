@@ -134,4 +134,6 @@ Bajamos un poco y encontraremos las claves dentro de la configuración del SDK, 
 
 ![p7](https://user-images.githubusercontent.com/118231871/204160787-784aa266-d611-4295-8c38-64fb17af2f34.PNG)
 
+***
+
 [Creación de Aplicación móvil en AppInventor](https://github.com/JacquiVA02/IoT/wiki/Creaci%C3%B3n-de-Aplicaci%C3%B3n-M%C3%B3vil-con-AppInventor)
