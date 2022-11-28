@@ -122,7 +122,7 @@ Seleccionaremos la opción de **"Usar npm"** y posteriormente daremos clic en el
 
 
 
-# Claves de acceso a la App
+# Claves de acceso a la App (ApiKey)
 
 Para poder tener acceso a nuestra aplicación y a la base de datos, debemos obtener las claves de acceso necesarias.
 
