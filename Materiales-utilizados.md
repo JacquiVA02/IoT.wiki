@@ -33,6 +33,8 @@ Para la realización de dicha solución, implementamos los siguientes:
 
 * MPU6050: Sensor de Aceleración y Rotación
 
+![sAceleracion](https://user-images.githubusercontent.com/118231871/204335465-0858fde0-0cc7-446f-89af-f77bdacc7196.jpg)
+
 
 # Materiales: Software
 Los programas que utilizamos para el desarrollo de nuestro proyecto en el ámbito de Software fueron:
