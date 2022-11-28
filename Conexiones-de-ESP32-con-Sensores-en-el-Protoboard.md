@@ -8,12 +8,19 @@ Para realizar cada una de las conexiones, fue necesario buscar cada una de las d
 **NOTA:** La datasheet puede variar dependiendo del modelo de ESP32 que tengamos.
 
 # DHT11: Sensor de Humedad y Temperatura  
-Es un sensor digital de temperatura y humedad relativa de bajo costo y fácil uso. Utiliza un sensor capacitivo de humedad y un termistor para medir el aire circundante, y muestra los datos mediante una señal digital en el pin de datos, es posible tener nuevos datos cada 2 segundos. Puede medir la humedad en un rango desde 20% hasta 90% y temperatura en el rango de 0ºC a 50ºC.
+> > > > > Es un sensor digital de temperatura y humedad relativa de bajo costo y fácil uso. Utiliza un sensor capacitivo de humedad y un termistor para medir el aire circundante, y muestra los datos mediante una señal digital en el pin de datos, es posible tener nuevos datos cada 2 segundos. Puede medir la humedad en un rango desde 20% hasta 90% y temperatura en el rango de 0ºC a 50ºC.
+
 ## Datasheet: DHT11
 ![ds2](https://user-images.githubusercontent.com/118231871/204113618-b87d62fd-bc66-4216-94cc-5676c84f716b.png)
 ## Conexiones entre ESP32 y Sensor de Humedad y Temperatura
 ![image](https://user-images.githubusercontent.com/114626853/204241135-d84685de-88d2-4499-975f-a1df299c315c.png)
 
+## Código: sensor de Humedad / Temperatura y ESP32
+Para este sensor es necesario instalar la librería DHT, para ello hacemos click en **Programa** --> **Incluir librería** - **Administrar Bibiotecas**:
+![image](https://user-images.githubusercontent.com/114626853/204323883-fd6c3de7-858b-4c11-b543-6b3ea81a975e.png)
+Buscamos _DHT_ para seleccionar **instalar**
+![image](https://user-images.githubusercontent.com/114626853/204324701-c2a1ebc5-c3f3-45f0-ad4c-560f99787d83.png)
+Después de esto podemos proceder a implementar el siguiente código para realizar la lectura del sensor:
 https://github.com/JacquiVA02/IoT/blob/main/dht11_gpio_4.ino
 
 
@@ -23,6 +30,9 @@ Es un sensor utilizado para controlar la calidad de aire, se encarga de la detec
 ![ds3](https://user-images.githubusercontent.com/118231871/204113647-ea190431-685f-4a3d-b32e-355333f9cf1a.png)
 ## Conexiones entre ESP32 y Sensor de Calidad de Aire
 ![image](https://user-images.githubusercontent.com/114626853/204300258-5e217c5a-2a85-45f2-8c09-3bb3aba6a737.png)
+
+## Código: sensor Calidad de Aire y ESP32
+Con el siguiente código podemos comprobar el funcionamiento del sensor con la placa ESP32 utilizando Arduino, es importante resaltar que arroja 1 para ausencia de gas y 0 para presencia de este:
 https://github.com/JacquiVA02/IoT/blob/main/SCalidadAire.ino
 
 
@@ -35,7 +45,7 @@ El sensor ultrasónico utiliza un sonar para determinar la distancia a un objeto
 ![image](https://user-images.githubusercontent.com/114626853/204241337-02525c43-17a0-41d5-9359-4751ecf0e537.png)
 
 ## Código: sensor ultrasónico HC-SR04 y ESP32
-El siguiente boceto es un ejemplo simple de cómo se puede obtener la distancia entre el sensor y un objeto utilizando la placa ESP32 con utilizando Arduino:
+Para comprobar que funciona correctamente, el siguiente boceto es un ejemplo simple de cómo se puede obtener la distancia entre el sensor y un objeto utilizando la placa ESP32 utilizando Arduino:
 https://github.com/JacquiVA02/IoT/blob/main/Sdistancia.ino
 
 
@@ -57,3 +67,5 @@ https://www.juanjobeunza.com/esp32-dht11/
 https://www.didacticaselectronicas.com/index.php/sensores/gases/sensor-de-gas-mq135-2016-02-08-04-34-49-sensores-de-gas-gases-benzeno-nh3-co2-amoniaco-dioxiodo-de-carbono-mq135-mq-135-detail#:~:text=Descripci%C3%B3n%3A,%2C%20Benceno%2C%20Humo%20y%20CO2.
 https://lastminuteengineers.com/mpu6050-accel-gyro-arduino-tutorial/
 https://www.diarioelectronicohoy.com/blog/configurar-el-mpu6050#:~:text=El%20MPU6050%20es%20un%20sensor,un%20regulador%20de%20voltaje%20en
+
+***
