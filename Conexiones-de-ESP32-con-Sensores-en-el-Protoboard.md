@@ -37,7 +37,7 @@ https://github.com/JacquiVA02/IoT/blob/main/SCalidadAire.ino
 
 # MPU6050: Sensor de Aceleración y Rotación
 ## Datasheet: MPU6050
-![Uploading dsaceleracion.png…]()
+![dsaceleracion](https://user-images.githubusercontent.com/118231871/204314670-2dd80633-8d87-4838-bdc4-0eb43d7d56bb.png)
 
 ## Conexiones entre ESP32 y Sensor de Aceleración y Rotación
 ![image](https://user-images.githubusercontent.com/114626853/204241465-342bfaa7-5877-4311-bdc1-d1bb23faaf8e.png)
