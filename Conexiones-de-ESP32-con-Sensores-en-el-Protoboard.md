@@ -8,7 +8,7 @@ Para realizar cada una de las conexiones, fue necesario buscar cada una de las d
 **NOTA:** La datasheet puede variar dependiendo del modelo de ESP32 que tengamos.
 
 # DHT11: Sensor de Humedad y Temperatura  
-> > > > > Es un sensor digital de temperatura y humedad relativa de bajo costo y fácil uso. Utiliza un sensor capacitivo de humedad y un termistor para medir el aire circundante, y muestra los datos mediante una señal digital en el pin de datos, es posible tener nuevos datos cada 2 segundos. Puede medir la humedad en un rango desde 20% hasta 90% y temperatura en el rango de 0ºC a 50ºC.
+Es un sensor digital de temperatura y humedad relativa de bajo costo y fácil uso. Utiliza un sensor capacitivo de humedad y un termistor para medir el aire circundante, y muestra los datos mediante una señal digital en el pin de datos, es posible tener nuevos datos cada 2 segundos. Puede medir la humedad en un rango desde 20% hasta 90% y temperatura en el rango de 0ºC a 50ºC.
 
 ## Datasheet: DHT11
 ![ds2](https://user-images.githubusercontent.com/118231871/204113618-b87d62fd-bc66-4216-94cc-5676c84f716b.png)
