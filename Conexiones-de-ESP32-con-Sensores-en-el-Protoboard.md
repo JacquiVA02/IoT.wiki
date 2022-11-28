@@ -73,7 +73,7 @@ El siguiente código nos sirve para leer la aceleración lineal y las imprime en
 https://github.com/JacquiVA02/IoT/blob/main/SaceleracionR.ino
 
 # Referencias
-Para obtener más información sobre los sensores recomendamos los siguientes links
+Para obtener más información sobre los sensores recomendamos los siguientes links:
 * https://www.todomicro.com.ar/insumos/224-sensor-de-temperatura-y-humedad-dht11-arduino.html
 * https://www.juanjobeunza.com/esp32-dht11/
 * https://www.didacticaselectronicas.com/index.php/sensores/gases/sensor-de-gas-mq135-2016-02-08-04-34-49-sensores-de-gas-gases-benzeno-nh3-co2-amoniaco-dioxiodo-de-carbono-mq135-mq-135-detail#:~:text=Descripci%C3%B3n%3A,%2C%20Benceno%2C%20Humo%20y%20CO2.
