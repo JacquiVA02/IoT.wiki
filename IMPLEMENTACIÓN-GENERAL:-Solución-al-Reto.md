@@ -57,7 +57,7 @@ Pantalla en AppInventor:
 
 Salida de Python en Thonny:
 
-![prue1 1](https://user-images.githubusercontent.com/118231871/204353208-813f70c3-266d-4f38-9aad-6370e578f18a.jpg)
+![sal1](https://user-images.githubusercontent.com/118231871/204365456-3fb9bde9-360f-4dce-9c32-bde6c7d0ab3b.PNG)
 
 Información en Base de Datos:
 
@@ -78,7 +78,7 @@ Pantalla en AppInventor:
 
 Salida de Python en Thonny:
 
-![prue2 2](https://user-images.githubusercontent.com/118231871/204353758-428fcd2e-4477-4285-9b9c-be514d0a5527.jpg)
+![sal2](https://user-images.githubusercontent.com/118231871/204365421-63b9a84e-0a0c-46fa-b2af-58c264109521.PNG)
 
 Información en Base de Datos:
 
