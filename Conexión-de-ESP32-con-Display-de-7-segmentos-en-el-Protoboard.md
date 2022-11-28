@@ -8,7 +8,8 @@ Tuvimos que acoplar las conexiones a nuestros recursos con apoyo del datasheet t
 
 
 ## Conexiones implementadas
-![image](https://user-images.githubusercontent.com/114626853/204245796-9ff3ffe5-c0ea-4dc0-ad7f-9ccf8440c62c.png)
+![image](https://user-images.githubusercontent.com/114626853/204298565-9461912a-703c-4308-9712-708ec35074d3.png)
+
 
 
 
