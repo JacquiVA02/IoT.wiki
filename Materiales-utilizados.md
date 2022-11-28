@@ -77,3 +77,5 @@ El requisito de éste proyecto requería del uso del lenguaje de programación "
 Sin embargo, si no conoces algún IDE que puedas utilizar, te recomendamos **Thonny**, el cual es un entorno de desarrollo integrado para Python diseñado para principiantes, además, fue el entorno de desarrollo que utilizamos para la realización del proyecto.
 
 [Link de descarga de Thonny](https://thonny.org/)
+
+[Creación de una base de datos en Firebase](https://github.com/JacquiVA02/IoT/wiki/Base-de-Datos-en-Firebase)
