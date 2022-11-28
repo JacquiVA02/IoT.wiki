@@ -7,6 +7,8 @@ Asegúrate de que el modelo de tu placa sea VROOM, por ejemplo: ESP VROOM 32.
 ![ESP32](https://user-images.githubusercontent.com/118231871/204291779-2afb4e9b-6484-4a6b-926d-c5dee68a12b0.jpg)
 
 * Protoboard
+![image](https://user-images.githubusercontent.com/114626853/204342997-80c73c3f-ecd6-4ddf-9bce-22f7d8db5a63.png)
+
 * Jumpers (macho-macho y macho-hembra)
 * Resistencias de 110 OHM
 
