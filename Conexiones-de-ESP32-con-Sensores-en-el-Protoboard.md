@@ -18,7 +18,7 @@ Para realizar cada una de las conexiones, fue necesario buscar cada una de las d
 # MQ-135: Sensor de Gas
 ## Datasheet: MQ-135
 ![ds3](https://user-images.githubusercontent.com/118231871/204113647-ea190431-685f-4a3d-b32e-355333f9cf1a.png)
-## Conexión entre ESP32 Y Sensor de Gas
+## Conexión entre ESP32 y Sensor de Gas
 ![image](https://user-images.githubusercontent.com/114626853/204241259-53ea0de3-a0a7-48c6-a477-88450d2a8024.png)
 
 
