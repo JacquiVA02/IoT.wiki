@@ -30,5 +30,8 @@ En el presente código final se implementaron partes de los códigos de arduino 
 
 Además, se añadieron nuevas librerías y partes de código que permiten el enlace con la base de datos en firebase y además la conexión al internet de la institución, es decir, del Tecnológico de Monterrey a través del correo institucional y la contraseña de dicho correo; dichas partes de código las explicaremos a continuación.
 
+Al inicio del código se importan las librerías que son necesarias para la ejecución.
+
+![cod1](https://user-images.githubusercontent.com/118231871/204336652-d070fbdb-84de-4b87-98b3-08e532f4f1ff.PNG)
 
 **CÓDIGO FINAL DEL RETO ->** https://github.com/JacquiVA02/IoT/blob/main/esp32_firebase_reto.ino
