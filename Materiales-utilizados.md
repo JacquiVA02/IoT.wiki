@@ -22,7 +22,13 @@ Para la realización de dicha solución, implementamos los siguientes:
 ![STemp](https://user-images.githubusercontent.com/118231871/204291189-7037ca2a-4945-48c9-ab02-a7bdd51f5a78.jpg)
 
 * MQ-135: Sensor de gas
+
+![SGas](https://user-images.githubusercontent.com/118231871/204291423-316b4b99-11bf-4820-9302-ab375bb49d57.jpg)
+
 * HR-SR04: Sensor de distancia (ultrasónico)
+
+![SDistancia](https://user-images.githubusercontent.com/118231871/204291450-ad4dce9a-36b4-4b0a-ae5c-53caa9361001.jpg)
+
 * MPU6050: Sensor de Aceleración y Rotación
 
 
