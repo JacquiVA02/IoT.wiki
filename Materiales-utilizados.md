@@ -46,7 +46,8 @@ Los programas que utilizamos para el desarrollo de nuestro proyecto en el ámbit
 El entorno de desarrollo integrado de Arduino es una aplicación multiplataforma que está escrita en el lenguaje de programación Java. 
 La implementación de éste IDE dentro del proyecto reside en el uso del ESP32 y los demás componentes electrónicos que requieren de códigos en lenguaje C para conectarse unos con otros.
 
-> Link de descarga de Arduino IDE -> https://www.arduino.cc/en/software/OldSoftwareReleases
+ [Link de descarga de Arduino IDE](https://www.arduino.cc/en/software/OldSoftwareReleases)
+
 
 **NOTA:** Versiones recomendadas para el correcto funcionamiento: 1.8.16 y 1.8.13.
 
@@ -74,4 +75,5 @@ Además se requiere instalar la paquetería de la _Placa ESP32_, siguiendo estos
 El requisito de éste proyecto requería del uso del lenguaje de programación "Python", por lo que realmente el uso de un IDE queda libre y abierto a las preferencias personales, siempre y cuando se pueda hacer uso del lenguaje y las librerías necesarias para el funcionamiento del código.
 
 Sin embargo, si no conoces algún IDE que puedas utilizar, te recomendamos **Thonny**, el cual es un entorno de desarrollo integrado para Python diseñado para principiantes, además, fue el entorno de desarrollo que utilizamos para la realización del proyecto.
-> Link de descarga de Thonny -> https://thonny.org/
+
+[Link de descarga de Thonny](https://thonny.org/)
