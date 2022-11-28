@@ -38,7 +38,8 @@ El sensor ultrasónico utiliza un sonar para determinar la distancia a un objeto
 # MPU6050: Sensor de Aceleración y Rotación
 El MPU6050 incluye un giroscopio y un acelerómetro, lo que nos permite medir la rotación en los tres ejes, la aceleración estática debida a la gravedad y la aceleración dinámica debida al movimiento. Los acelerómetros internamente tienen un MEMS (MicroElectroMechanical Systems) que de forma similar a un sistema masa-resorte permite medir la aceleración. Los giroscopios utilizan un MEMS (MicroElectroMechanical Systems) para medir la velocidad angular usando el efecto Coriolis.
 ## Datasheet: MPU6050
-![Uploading dsaceleracion.png…]()
+
+![dsaceleracion](https://user-images.githubusercontent.com/118231871/204318158-78c3848b-df84-43b1-8674-8a9fe69a1de8.png)
 
 ## Conexiones entre ESP32 y Sensor de Aceleración y Rotación
 ![image](https://user-images.githubusercontent.com/114626853/204241465-342bfaa7-5877-4311-bdc1-d1bb23faaf8e.png)
