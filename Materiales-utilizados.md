@@ -45,6 +45,7 @@ Para la realización de dicha solución, implementamos los siguientes:
 
 * MPU6050: Sensor de Aceleración y Rotación
 
+![sAceleracion](https://user-images.githubusercontent.com/118231871/204379407-468d3df7-105e-4962-a944-4585b8b4d3d8.jpg)
 
 # Materiales: Software
 Los programas que utilizamos para el desarrollo de nuestro proyecto en el ámbito de Software fueron:
@@ -60,6 +61,7 @@ La implementación de éste IDE dentro del proyecto reside en el uso del ESP32 y
 No te recomendamos descargar las versiones más actuales debido a algunos problemas que presentamos durante el desarrollo del proyecto.
 
 Una vez descargado el software, para agregar el ESP32 debemos incluir alguna de las siguientes URL en el apartado **Gestor de URLs Adicionales de Tarjetas**:
+
 * https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 
 * https://dl.espressif.com/dl/package_esp32_index.json
@@ -73,6 +75,7 @@ Para esto pulsaremos **Archivo** --> **Preferencias**
 
 Además se requiere instalar la paquetería de la _Placa ESP32_, siguiendo estos pasos:
 **Herramientas** --> **Placa...** --> **Gestor de tarjetas**
+
 ![image](https://user-images.githubusercontent.com/114626853/204341601-bcdea097-f74b-4963-9859-3e0157dee5ad.png)
 ![image](https://user-images.githubusercontent.com/114626853/204341956-c4012943-4cf7-4789-9bea-0b489bab6245.png)
 
