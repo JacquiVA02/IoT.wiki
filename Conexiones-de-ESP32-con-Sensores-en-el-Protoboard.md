@@ -16,7 +16,7 @@ Es un sensor digital de temperatura y humedad relativa de bajo costo y fácil us
 ![image](https://user-images.githubusercontent.com/114626853/204241135-d84685de-88d2-4499-975f-a1df299c315c.png)
 
 ## Código: sensor de Humedad / Temperatura y ESP32
-Para este sensor es necesario instalar la librería DHT, para ello hacemos click en **Programa** --> **Incluir librería** - **Administrar Bibiotecas**:
+Para este sensor es necesario instalar la librería DHT, para ello hacemos click en **Programa** --> **Incluir librería** - **Administrar Bibliotecas**:
 
 ![image](https://user-images.githubusercontent.com/114626853/204323883-fd6c3de7-858b-4c11-b543-6b3ea81a975e.png)
 
@@ -24,7 +24,7 @@ Buscamos _DHT_ para seleccionar **instalar**
 
 ![image](https://user-images.githubusercontent.com/114626853/204324701-c2a1ebc5-c3f3-45f0-ad4c-560f99787d83.png)
 Después de esto podemos proceder a implementar el siguiente código para realizar la lectura del sensor:
-https://github.com/JacquiVA02/IoT/blob/main/dht11_gpio_4.ino
+https://github.com/JacquiVA02/IoT/blob/main/Sdht11.ino
 
 
 # MQ-135: Sensor de Calidad de Aire
