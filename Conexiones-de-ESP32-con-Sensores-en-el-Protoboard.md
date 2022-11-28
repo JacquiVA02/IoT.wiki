@@ -61,6 +61,7 @@ El MPU6050 incluye un giroscopio y un acelerómetro, lo que nos permite medir la
 
 ## Código: sensor de Aceleración / Rotación y ESP32
 Para capturar la salida de datos del sensor es necesario contar con las siguientes librerías, así que realizamos los mismos pasos para encontrarlas, hacemos click en **Programa** --> **Incluir librería** --> **Administrar Bibliotecas**:
+
 Buscamos _mpu6050_:
 ![image](https://user-images.githubusercontent.com/114626853/204328634-6ac9189a-bc93-44a1-931c-84a833b12ea2.png)
 _Adafruit Unified_:
