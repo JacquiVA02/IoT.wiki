@@ -1,5 +1,15 @@
 # Conexiones Finales
 
+Las siguientes imágenes demuestran nuestro resultado final de la implementación de los sensores con la placa ESP32 en el protoboard.
+
+![proto1](https://user-images.githubusercontent.com/118231871/204335860-5e4421a2-b521-4084-b04d-2f6253ac49ee.jpg)
+
+![proto2](https://user-images.githubusercontent.com/118231871/204335877-3b494ca7-37bb-4538-b135-b23ec27da4de.jpg)
+
+![proto3](https://user-images.githubusercontent.com/118231871/204335923-fda343f0-53aa-4b0b-b8ed-9175ae20f0ca.jpg)
+
+
+
 # Aplicación Final en AppInventor
 ## Interfaz
 
